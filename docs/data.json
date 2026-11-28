@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-27T19:44:04+00:00",
+ "generated_at": "2026-11-28T18:35:37+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 849,
+ "count": 859,
  "debug": {
-  "rows_scanned": 160322,
+  "rows_scanned": 160342,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -42,27 +42,27 @@
   "top_categories": [
    [
     "EATING OR DRINKING ESTABLISHMENT",
-    36735
+    36738
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-    26378
+    26380
    ],
    [
     "PUBLIC GARAGE",
-    11765
+    11763
    ],
    [
     "PERSONAL SERVICES SETTINGS",
-    11246
+    11253
    ],
    [
     "TAXICAB OWNER",
-    9339
+    9340
    ],
    [
     "BUILDING RENOVATOR",
-    9055
+    9052
    ],
    [
     "NOISE EXEMPTION",
@@ -70,11 +70,11 @@
    ],
    [
     "TOW TRUCK OWNER",
-    4827
+    4826
    ],
    [
     "TEMPORARY SIGN - MOBILE",
-    4529
+    4536
    ],
    [
     "MASTER PLUMBER",
@@ -82,11 +82,11 @@
    ],
    [
     "DRIVING INSTRUCTOR (V)",
-    3141
+    3142
    ],
    [
     "SIDEWALK CAFE",
-    2496
+    2497
    ],
    [
     "PLUMBING CONTRACTOR",
@@ -94,11 +94,11 @@
    ],
    [
     "LIMOUSINE OWNER",
-    2349
+    2351
    ],
    [
     "LAUNDRY PREMISES",
-    2250
+    2249
    ],
    [
     "COMMERCIAL PARKING LOT",
@@ -106,15 +106,15 @@
    ],
    [
     "HOLISTIC CENTRE",
-    2046
+    2045
    ],
    [
     "SECOND-HAND SHOP",
-    1813
+    1814
    ],
    [
     "MASTER HEATING INSTALLER",
-    1424
+    1422
    ],
    [
     "MOTORIZED REFRESHMENT VEHICLE OWNER",
@@ -130,7 +130,7 @@
    ],
    [
     "HEATING CONTRACTOR",
-    801
+    800
    ],
    [
     "DRIVING SCHOOL OPERATOR (B)",
@@ -154,11 +154,11 @@
    ],
    [
     "VAPOUR PRODUCT RETAILER",
-    559
+    561
    ],
    [
     "HAWKER/PEDLAR ON FOOT",
-    529
+    528
    ]
   ]
  },
@@ -199,11 +199,144 @@
    "licence_no": "B71-5688316"
   },
   {
+   "name": "LOBSTER FACTORY BOIL AND GRILL",
+   "address": "4750 YONGE ST, #109 & 113, TORONTO, ON, M2N 5M6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-01",
+   "licence_no": "B71-5690474"
+  },
+  {
    "name": "MOUNTAIN CONVENIENCE STORE INC",
    "address": "226 VAUGHAN RD, TORONTO, ON, M6C 2M6",
    "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
    "issued": "2026-11-30",
    "licence_no": "B50-5684182"
+  },
+  {
+   "name": "ROCHAK ASIAN GROCERY",
+   "address": "4162 KINGSTON RD, TORONTO, ON, M1E 2M4",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-11-28",
+   "licence_no": "B50-5679596"
+  },
+  {
+   "name": "MEENA'S FINE FOODS",
+   "address": "1295 MORNINGSIDE AVE, #22, TORONTO, ON, M1B 4Z4",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-11-28",
+   "licence_no": "B50-5684540"
+  },
+  {
+   "name": "TESTE-GO CAFE",
+   "address": "2426 KINGSTON RD, #1 - MAIN, TORONTO, ON, M1N 1V3",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-11-28",
+   "licence_no": "B50-5688333"
+  },
+  {
+   "name": "BANH MI KHONG VIETNAMESE SANDWICH AND BOBA TEA",
+   "address": "12 JANE ST, TORONTO, ON, M6S 3Y2",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-11-28",
+   "licence_no": "B50-5689737"
+  },
+  {
+   "name": "ARTHAA",
+   "address": "828 BAY ST, TORONTO, ON, M5S 1Z6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-11-28",
+   "licence_no": "B71-5690501"
+  },
+  {
+   "name": "PANPAN DUMPLING",
+   "address": "2313 YONGE ST, TORONTO, ON, M4P 2C6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-11-28",
+   "licence_no": "B71-5690506"
+  },
+  {
+   "name": "SYN HALAL MEAT",
+   "address": "565 MARKHAM RD, #3, TORONTO, ON, M1H 2A3",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-11-27",
+   "licence_no": "B50-5688341"
+  },
+  {
+   "name": "JC MART",
+   "address": "132-134 SIMCOE ST, TORONTO, ON, M5H 3G4",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-11-27",
+   "licence_no": "B50-5688696"
+  },
+  {
+   "name": "Y&E CARIBBEAN BISTRO",
+   "address": "2350 YONGE ST, TORONTO, ON, M4P 2E6",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-11-27",
+   "licence_no": "B50-5688845"
+  },
+  {
+   "name": "CORRADO'S THE DOG HOUSE",
+   "address": "1104 VICTORIA PARK AVE, TORONTO, ON, M4B 2K3",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-11-27",
+   "licence_no": "B50-5689880"
+  },
+  {
+   "name": "SIMPLE AND SWEET CANDY CO",
+   "address": "8 WESTMORE DR, #1408, TORONTO, ON, M9V 3Z7",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-11-27",
+   "licence_no": "B50-5690647"
+  },
+  {
+   "name": "SUMITORI",
+   "address": "3280 MIDLAND AVE, #24, TORONTO, ON, M1V 4W9",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-11-27",
+   "licence_no": "B71-5685671"
+  },
+  {
+   "name": "H3 MATRIX",
+   "address": "2150 MCNICOLL AVE, TORONTO, ON, M1V 0E3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-11-27",
+   "licence_no": "B71-5686072"
+  },
+  {
+   "name": "JARDIN SUCRE PATISSERIE",
+   "address": "442 BLOOR ST W, TORONTO, ON, M5S 1X8",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-11-27",
+   "licence_no": "B71-5689947"
+  },
+  {
+   "name": "SECOND CUP CAFE",
+   "address": "695 WILSON AVE, TORONTO, ON, M3K 1E3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-11-27",
+   "licence_no": "B71-5690616"
+  },
+  {
+   "name": "MCDONALD'S RESTAURANT",
+   "address": "2876 DUNDAS ST W, TORONTO, ON, M6P 1Y8",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-11-27",
+   "licence_no": "B71-5690624"
+  },
+  {
+   "name": "MISC COFFEE INC",
+   "address": "155 DOVERCOURT RD, TORONTO, ON, M6J 3C6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-11-27",
+   "licence_no": "B71-5678597"
+  },
+  {
+   "name": "COURT'S HOUSE FOOD COURT",
+   "address": "202 SPADINA AVE, #2, TORONTO, ON, M5T 2C2",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-11-27",
+   "licence_no": "B71-5690649"
   },
   {
    "name": "ONE MEDICAL PHARMACY",
@@ -213,11 +346,32 @@
    "licence_no": "B50-5688806"
   },
   {
+   "name": "ONO POKE BAR",
+   "address": "5650 YONGE ST, C-5, TORONTO, ON, M2S 4G3",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-11-26",
+   "licence_no": "B50-5683920"
+  },
+  {
+   "name": "MORNINGSIDE",
+   "address": "1300 EGLINTON AVE W, #3, TORONTO, ON, M3C 0C7",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-11-26",
+   "licence_no": "B50-5689719"
+  },
+  {
    "name": "CAFE MIMICO",
    "address": "300 MANITOBA ST, #9, TORONTO, ON, M8Y 4G6",
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-11-26",
    "licence_no": "B71-5675231"
+  },
+  {
+   "name": "JAM JAM",
+   "address": "793 BATHURST ST, TORONTO, ON, M5S 1Z5",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-11-26",
+   "licence_no": "B71-5690001"
   },
   {
    "name": "CIRCLE K",
@@ -843,7 +997,7 @@
    "licence_no": "B50-5684657"
   },
   {
-   "name": "HASTY MARKET",
+   "name": "LEASIDE CONVENIENCE",
    "address": "1386 BAYVIEW AVE, #2, TORONTO, ON, M4G 3A1",
    "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
    "issued": "2026-11-10",
@@ -6021,90 +6175,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-07-31",
    "licence_no": "B71-5656533"
-  },
-  {
-   "name": "INFINITY MART",
-   "address": "801 BAY ST, #3-4, TORONTO, ON, M5S 1Y9",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-07-30",
-   "licence_no": "B50-5654644"
-  },
-  {
-   "name": "COCOA LATTE",
-   "address": "669 ST CLAIR AVE W, TORONTO, ON, M6C 1A7",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-07-30",
-   "licence_no": "B50-5652873"
-  },
-  {
-   "name": "APPROVED COFFEE",
-   "address": "7 QUEENS QUAY E, TORONTO, ON, M5J 2H1",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-07-30",
-   "licence_no": "B50-5656272"
-  },
-  {
-   "name": "ON/OFF",
-   "address": "5463 YONGE ST, TORONTO, ON, M2N 5S1",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-07-30",
-   "licence_no": "B71-5652302"
-  },
-  {
-   "name": "SECOND CUP COFFEE",
-   "address": "98 MARINE PARADE DR, TORONTO, ON, M8V 0H2",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-07-30",
-   "licence_no": "B71-5652309"
-  },
-  {
-   "name": "PITA LITE",
-   "address": "4698 YONGE ST, TORONTO, ON, M2N 5M4",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-07-30",
-   "licence_no": "B71-5654652"
-  },
-  {
-   "name": "TAQUERIA EL PASTORCITO",
-   "address": "2712 KEELE ST, TORONTO, ON, M3M 2G1",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-07-30",
-   "licence_no": "B71-5654663"
-  },
-  {
-   "name": "99 GRILL",
-   "address": "692 YONGE ST, TORONTO, ON, M4Y 2A6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-07-30",
-   "licence_no": "B71-5656229"
-  },
-  {
-   "name": "BARBURRITO",
-   "address": "1289 LAWRENCE AVE W, E3, TORONTO, ON, M6L 1A5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-07-30",
-   "licence_no": "B71-5656240"
-  },
-  {
-   "name": "BIENVENIDO A CASA",
-   "address": "1710 EGLINTON AVE W, TORONTO, ON, M6E 2H5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-07-30",
-   "licence_no": "B71-5656241"
-  },
-  {
-   "name": "SUPREME TASTE",
-   "address": "357 BROADVIEW AVE, TORONTO, ON, M4M 2H1",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-07-30",
-   "licence_no": "B71-5656245"
-  },
-  {
-   "name": "CHAMSINE RESTAURANT",
-   "address": "795 ST CLAIR AVE W, TORONTO, ON, M6C 1B9",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-07-30",
-   "licence_no": "B71-5656282"
   }
  ]
 }
