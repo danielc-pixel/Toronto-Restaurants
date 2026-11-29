@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T18:35:37+00:00",
+ "generated_at": "2026-11-29T18:57:07+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 859,
+ "count": 850,
  "debug": {
   "rows_scanned": 160342,
   "fields": [
@@ -6112,69 +6112,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-01",
    "licence_no": "B71-5656271"
-  },
-  {
-   "name": "HEALTHY PLANET SCARBOROUGH - BIRCHMOUNT & SHEPPARD",
-   "address": "3607 SHEPPARD AVE E, TORONTO, ON, M1T 3K8",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-07-31",
-   "licence_no": "B50-5654424"
-  },
-  {
-   "name": "TITO TORONTO",
-   "address": "2831 BATHURST ST, TORONTO, ON, M6B 3A4",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-07-31",
-   "licence_no": "B50-5654835"
-  },
-  {
-   "name": "MOHAMMAD PIROTI",
-   "address": "3553 LAWRENCE AVE E, TORONTO, ON, M1H 1B2",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-07-31",
-   "licence_no": "B50-5654671"
-  },
-  {
-   "name": "CAKE YOUR WAY",
-   "address": "825 COLLEGE ST, TORONTO, ON, M6G 1C9",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-07-31",
-   "licence_no": "B50-5656534"
-  },
-  {
-   "name": "GEETHAM VEG RESTAURANT",
-   "address": "1249 ELLESMERE RD, TORONTO, ON, M1P 2X8",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-07-31",
-   "licence_no": "B71-5642682"
-  },
-  {
-   "name": "DUMPLING SHOP",
-   "address": "184 WILLOWDALE AVE, TORONTO, ON, M2N 4Y8",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-07-31",
-   "licence_no": "B71-5656516"
-  },
-  {
-   "name": "TECOLOTE MARKET",
-   "address": "91-95 FRONT ST E, LL30, TORONTO, ON, M5E 1C2",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-07-31",
-   "licence_no": "B71-5656289"
-  },
-  {
-   "name": "TEABYDO",
-   "address": "672 YONGE ST, TORONTO, ON, M4Y 2A6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-07-31",
-   "licence_no": "B71-5656526"
-  },
-  {
-   "name": "WHAT MATTERS?",
-   "address": "2986 DUNDAS ST W, TORONTO, ON, M6P 1Z3",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-07-31",
-   "licence_no": "B71-5656533"
   }
  ]
 }
