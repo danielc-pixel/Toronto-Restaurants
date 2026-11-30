@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T18:57:07+00:00",
+ "generated_at": "2026-11-30T23:49:22+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 850,
+ "count": 844,
  "debug": {
   "rows_scanned": 160342,
   "fields": [
@@ -6070,48 +6070,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-02",
    "licence_no": "B71-5653946"
-  },
-  {
-   "name": "KRAVEE",
-   "address": "3371 BLOOR ST W, TORONTO, ON, M8X 1G2",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-01",
-   "licence_no": "B50-5653193"
-  },
-  {
-   "name": "ONE SUSHI & ROLLS",
-   "address": "848 KING ST W, GROUND FL, TORONTO, ON, M5V 1P1",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-01",
-   "licence_no": "B71-5651718"
-  },
-  {
-   "name": "A&W",
-   "address": "642 CHURCH ST, TORONTO, ON, M4Y 2G3",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-01",
-   "licence_no": "B71-5654409"
-  },
-  {
-   "name": "HELVACI ADEM TURKISH CAFE",
-   "address": "886 WILSON AVE, TORONTO, ON, M3K 1E7",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-01",
-   "licence_no": "B71-5654429"
-  },
-  {
-   "name": "SHREE SWAMI SAMARTHA VADAPAV HARBORFRONT",
-   "address": "8 QUEENS QUAY W, #107, TORONTO, ON, M5J 2V7",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-01",
-   "licence_no": "B71-5656230"
-  },
-  {
-   "name": "IMPERFECT FRESH EATS",
-   "address": "1108 BAY ST, TORONTO, ON, M5S 2W9",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-01",
-   "licence_no": "B71-5656271"
   }
  ]
 }
