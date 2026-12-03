@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-02T08:22:13+00:00",
+ "generated_at": "2026-12-03T13:00:38+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 851,
+ "count": 865,
  "debug": {
-  "rows_scanned": 160320,
+  "rows_scanned": 160348,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -46,19 +46,19 @@
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-    26375
+    26386
    ],
    [
     "PUBLIC GARAGE",
-    11757
+    11760
    ],
    [
     "PERSONAL SERVICES SETTINGS",
-    11255
+    11267
    ],
    [
     "TAXICAB OWNER",
-    9339
+    9333
    ],
    [
     "BUILDING RENOVATOR",
@@ -74,27 +74,27 @@
    ],
    [
     "TEMPORARY SIGN - MOBILE",
-    4536
+    4538
    ],
    [
     "MASTER PLUMBER",
-    3290
+    3291
    ],
    [
     "DRIVING INSTRUCTOR (V)",
-    3141
+    3139
    ],
    [
     "SIDEWALK CAFE",
-    2497
+    2498
    ],
    [
     "PLUMBING CONTRACTOR",
-    2382
+    2384
    ],
    [
     "LIMOUSINE OWNER",
-    2352
+    2354
    ],
    [
     "LAUNDRY PREMISES",
@@ -102,19 +102,19 @@
    ],
    [
     "COMMERCIAL PARKING LOT",
-    2064
+    2063
    ],
    [
     "HOLISTIC CENTRE",
-    2044
+    2045
    ],
    [
     "SECOND-HAND SHOP",
-    1814
+    1813
    ],
    [
     "MASTER HEATING INSTALLER",
-    1422
+    1423
    ],
    [
     "MOTORIZED REFRESHMENT VEHICLE OWNER",
@@ -154,7 +154,7 @@
    ],
    [
     "VAPOUR PRODUCT RETAILER",
-    563
+    565
    ],
    [
     "HAWKER/PEDLAR ON FOOT",
@@ -169,6 +169,139 @@
    "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
    "issued": "2026-12-04",
    "licence_no": "B50-5668444"
+  },
+  {
+   "name": "SCOOP & SIP",
+   "address": "2623 EGLINTON AVE E, #2, TORONTO, ON, M1K 2S2",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-03",
+   "licence_no": "B50-5688497"
+  },
+  {
+   "name": "IF YOU LOVE TIRAMISU",
+   "address": "8 WESTMORE DR, S2, TORONTO, ON, M9V 3Z7",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-03",
+   "licence_no": "B50-5690618"
+  },
+  {
+   "name": "EL MARACUCHO TORONTO",
+   "address": "1201 BROADVIEW AVE, TORONTO, ON, M4K 2T1",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-03",
+   "licence_no": "B71-5688224"
+  },
+  {
+   "name": "YONGE AND ELIGIBLE CAFE",
+   "address": "155 REDPATH AVE, #101, TORONTO, ON, M4P 2K5",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-03",
+   "licence_no": "B71-5688691"
+  },
+  {
+   "name": "KARAHI POINT EXPRESS",
+   "address": "736 BAY ST, #1, TORONTO, ON, M5G 2M4",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-03",
+   "licence_no": "B71-5689859"
+  },
+  {
+   "name": "CALYPSO QUEEN 3",
+   "address": "2584 FINCH AVE W, #2, TORONTO, ON, M9M 2G3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-03",
+   "licence_no": "B71-5691055"
+  },
+  {
+   "name": "DELICIOUS EMPANADAS & LATIN CAFE",
+   "address": "921 COLLEGE ST, TORONTO, ON, M6H 1A1",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-02",
+   "licence_no": "B50-5684553"
+  },
+  {
+   "name": "WONTI",
+   "address": "28 FINCH AVE W, #109, TORONTO, ON, M2N 2G7",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-02",
+   "licence_no": "B50-5686219"
+  },
+  {
+   "name": "SWEET TURTLE DESSERTS LAB",
+   "address": "10 NORTHTOWN WAY, #105, TORONTO, ON, M2N 7L4",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-02",
+   "licence_no": "B50-5691104"
+  },
+  {
+   "name": "MUMTAZ GROCERIES AND MEAT",
+   "address": "1069 DANFORTH AVE, TORONTO, ON, M4J 1M1",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-02",
+   "licence_no": "B50-5691111"
+  },
+  {
+   "name": "MANG RC TAHO CAFE",
+   "address": "4119 BATHURST ST, #2, TORONTO, ON, M3H 3P4",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-02",
+   "licence_no": "B50-5690648"
+  },
+  {
+   "name": "IQ FOODS",
+   "address": "100 KING ST W, #102, TORONTO, ON, M5H 1H1",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-02",
+   "licence_no": "B50-5677354"
+  },
+  {
+   "name": "IVY SWEET",
+   "address": "3272 MIDLAND AVE, B125, TORONTO, ON, M1V 0C7",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-02",
+   "licence_no": "B50-5691116"
+  },
+  {
+   "name": "ROLL ME UP ICE CREAM",
+   "address": "62 OVERLEA BLVD, B20, TORONTO, ON, M4H 1C4",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-02",
+   "licence_no": "B71-5685672"
+  },
+  {
+   "name": "MR. GREEK",
+   "address": "861 YORK MILLS RD, #3, TORONTO, ON, M3B 1Y2",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-02",
+   "licence_no": "B71-5688368"
+  },
+  {
+   "name": "M-T FISHBALL NOODLE",
+   "address": "3101 KENNEDY RD, C09, TORONTO, ON, M1V 4Y1",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-02",
+   "licence_no": "B71-5688505"
+  },
+  {
+   "name": "FIRE & FORK GRILL",
+   "address": "2200 DUNDAS ST W, TORONTO, ON, M6R 1X3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-02",
+   "licence_no": "B71-5689709"
+  },
+  {
+   "name": "BACCHUS COVE",
+   "address": "1376 QUEEN ST W, TORONTO, ON, M6K 1L7",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-02",
+   "licence_no": "B71-5690015"
+  },
+  {
+   "name": "ALL WAYS CARBONIC",
+   "address": "760 DUNDAS ST W, TORONTO, ON, M6J 1T9",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-02",
+   "licence_no": "B71-5688793"
   },
   {
    "name": "HAMZAH HALAL MEAT & GROCERY",
@@ -190,6 +323,20 @@
    "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
    "issued": "2026-12-01",
    "licence_no": "B50-5688375"
+  },
+  {
+   "name": "KOREWA",
+   "address": "67 RONCESVALLES AVE, TORONTO, ON, M6R 2K6",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-01",
+   "licence_no": "B50-5691060"
+  },
+  {
+   "name": "LAMOCHI SWEETS - SKYCITY",
+   "address": "3272 MIDLAND AVE, B115, TORONTO, ON, M1V 0C7",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-01",
+   "licence_no": "B50-5690625"
   },
   {
    "name": "908 COFFEE & EATERY",
@@ -218,6 +365,13 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-12-01",
    "licence_no": "B71-5690605"
+  },
+  {
+   "name": "SHAHBNDAR RESTAURANT",
+   "address": "2851A KINGSTON RD, TORONTO, ON, M1M 1N2",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-01",
+   "licence_no": "B71-5691076"
   },
   {
    "name": "MOUNTAIN CONVENIENCE STORE INC",
@@ -6063,62 +6217,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-05",
    "licence_no": "B71-5657190"
-  },
-  {
-   "name": "SHAGHF CAFE",
-   "address": "55 LEBOVIC AVE, C111, TORONTO, ON, M1L 0H2",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-04",
-   "licence_no": "B50-5656251"
-  },
-  {
-   "name": "WHISKED GLUTEN-FREE BAKERY",
-   "address": "1970 ELLESMERE RD, #4, TORONTO, ON, M1H 2W1",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-04",
-   "licence_no": "B50-5656934"
-  },
-  {
-   "name": "DOUGHBITS DESSERT HOUSE",
-   "address": "3830 BLOOR ST W, TORONTO, ON, M9B 1K8",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-04",
-   "licence_no": "B50-5656945"
-  },
-  {
-   "name": "KIEM'S KITCHEN",
-   "address": "8 WESTMORE DR, N9, TORONTO, ON, M9V 3Z7",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-04",
-   "licence_no": "B50-5656957"
-  },
-  {
-   "name": "MAKI MART",
-   "address": "5371 YONGE ST, #13, TORONTO, ON, M2N 5R6",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-04",
-   "licence_no": "B50-5656962"
-  },
-  {
-   "name": "DONUTLAN",
-   "address": "688 GERRARD ST E, TORONTO, ON, M4M 1Y3",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-04",
-   "licence_no": "B71-5652283"
-  },
-  {
-   "name": "HANA SUSHI",
-   "address": "1049 BLOOR ST W, TORONTO, ON, M6H 1M4",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-04",
-   "licence_no": "B71-5656930"
-  },
-  {
-   "name": "SOUVLAKI BOYZZZ",
-   "address": "541 DANFORTH AVE, TORONTO, ON, M4K 1P7",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-04",
-   "licence_no": "B71-5656941"
   }
  ]
 }
