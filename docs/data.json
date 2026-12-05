@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-04T19:31:20+00:00",
+ "generated_at": "2026-12-05T19:00:18+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 861,
+ "count": 854,
  "debug": {
   "rows_scanned": 160363,
   "fields": [
@@ -6140,55 +6140,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-07",
    "licence_no": "B71-5657868"
-  },
-  {
-   "name": "TOUPIE PREMIUM ACAI",
-   "address": "298 SPADINA AVE, #300, TORONTO, ON, M5T 2E7",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-06",
-   "licence_no": "B50-5653992"
-  },
-  {
-   "name": "SHONAN SANDWICH SWEETS",
-   "address": "26 LEE CENTRE DR, #25, TORONTO, ON, M1H 3J1",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-06",
-   "licence_no": "B50-5657386"
-  },
-  {
-   "name": "CINNAHOLIC",
-   "address": "65 FRONT ST W, CRU408, TORONTO, ON, M5J 1E6",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-06",
-   "licence_no": "B50-5657394"
-  },
-  {
-   "name": "JIMMY'S COFFEE",
-   "address": "585 UNIVERSITY AVE, LPMB102, TORONTO, ON, M5G 2N2",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-06",
-   "licence_no": "B50-5654422"
-  },
-  {
-   "name": "POPEYES LOUISIANA KITCHEN",
-   "address": "3571 SHEPPARD AVE E, TORONTO, ON, M1T 3K8",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-06",
-   "licence_no": "B71-5653391"
-  },
-  {
-   "name": "LOST CRAFT BREWERY",
-   "address": "482-484 FRONT ST E, #4, TORONTO, ON, M5A 0J1",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-06",
-   "licence_no": "B71-5656276"
-  },
-  {
-   "name": "BIG WAY HOT POT",
-   "address": "4775 YONGE ST, #114, TORONTO, ON, M2N 5M5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-06",
-   "licence_no": "B71-5653172"
   }
  ]
 }
