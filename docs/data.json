@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T18:57:55+00:00",
+ "generated_at": "2026-12-08T00:10:42+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 848,
+ "count": 845,
  "debug": {
   "rows_scanned": 160378,
   "fields": [
@@ -6077,27 +6077,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-10",
    "licence_no": "B71-5658242"
-  },
-  {
-   "name": "RIKKI TIKKI",
-   "address": "71 JARVIS ST, TORONTO, ON, M5C 2H2",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-08",
-   "licence_no": "B71-5651194"
-  },
-  {
-   "name": "DARK HORSE ESPRESSO BAR",
-   "address": "25 THE WEST MALL, #3038, TORONTO, ON, M9C 1B8",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-08",
-   "licence_no": "B71-5656279"
-  },
-  {
-   "name": "DARK HORSE ESPRESSO BAR",
-   "address": "941 COLLEGE ST, TORONTO, ON, M6H 1A6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-08",
-   "licence_no": "B71-5656280"
   }
  ]
 }
