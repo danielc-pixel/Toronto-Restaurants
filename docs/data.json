@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T00:10:42+00:00",
+ "generated_at": "2026-12-08T22:09:38+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 845,
+ "count": 861,
  "debug": {
-  "rows_scanned": 160378,
+  "rows_scanned": 160377,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -38,31 +38,31 @@
     "licenceaddressline3"
    ]
   },
-  "newest_food_issue_date": "2026-12-05",
+  "newest_food_issue_date": "2027-01-01",
   "top_categories": [
    [
     "EATING OR DRINKING ESTABLISHMENT",
-    36735
+    36737
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-    26398
+    26399
    ],
    [
     "PUBLIC GARAGE",
-    11762
+    11764
    ],
    [
     "PERSONAL SERVICES SETTINGS",
-    11271
+    11274
    ],
    [
     "TAXICAB OWNER",
-    9334
+    9329
    ],
    [
     "BUILDING RENOVATOR",
-    9050
+    9048
    ],
    [
     "NOISE EXEMPTION",
@@ -74,11 +74,11 @@
    ],
    [
     "TEMPORARY SIGN - MOBILE",
-    4543
+    4545
    ],
    [
     "MASTER PLUMBER",
-    3291
+    3290
    ],
    [
     "DRIVING INSTRUCTOR (V)",
@@ -86,7 +86,7 @@
    ],
    [
     "SIDEWALK CAFE",
-    2499
+    2500
    ],
    [
     "PLUMBING CONTRACTOR",
@@ -94,11 +94,11 @@
    ],
    [
     "LIMOUSINE OWNER",
-    2355
+    2356
    ],
    [
     "LAUNDRY PREMISES",
-    2246
+    2245
    ],
    [
     "COMMERCIAL PARKING LOT",
@@ -106,7 +106,7 @@
    ],
    [
     "HOLISTIC CENTRE",
-    2045
+    2046
    ],
    [
     "SECOND-HAND SHOP",
@@ -114,7 +114,7 @@
    ],
    [
     "MASTER HEATING INSTALLER",
-    1423
+    1422
    ],
    [
     "MOTORIZED REFRESHMENT VEHICLE OWNER",
@@ -126,15 +126,15 @@
    ],
    [
     "NON-MOTORIZED REFRESHMENT VEHICLE OWNER",
-    1070
+    1069
    ],
    [
     "HEATING CONTRACTOR",
-    800
+    799
    ],
    [
     "DRIVING SCHOOL OPERATOR (B)",
-    776
+    775
    ],
    [
     "MARKETING DISPLAY",
@@ -163,6 +163,125 @@
   ]
  },
  "records": [
+  {
+   "name": "GYOU & SWEETS STORY",
+   "address": "630 YONGE ST, TORONTO, ON, M4Y 1Z8",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2027-01-01",
+   "licence_no": "B71-5691177"
+  },
+  {
+   "name": "ISLAND OYSTERS",
+   "address": "50 BRANT ST, TORONTO, ON, M5V 3G9",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-08",
+   "licence_no": "B50-5688853"
+  },
+  {
+   "name": "BLONDIES",
+   "address": "16 DUPONT ST, TORONTO, ON, M5R 1V2",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-08",
+   "licence_no": "B50-5690512"
+  },
+  {
+   "name": "CHEF ROOM",
+   "address": "133 MANVILLE RD, #21, TORONTO, ON, M1L 4J7",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-08",
+   "licence_no": "B50-5691083"
+  },
+  {
+   "name": "POPEYES LOUISIANA KITCHEN",
+   "address": "553 BLOOR ST W, TORONTO, ON, M5S 1Y6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-08",
+   "licence_no": "B71-5670771"
+  },
+  {
+   "name": "ONO POKE BAR (YONGE & WELLESLEY)",
+   "address": "632 YONGE ST, G/F, TORONTO, ON, M4Y 1Z8",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-08",
+   "licence_no": "B71-5691079"
+  },
+  {
+   "name": "MOMIJI JAPANESE GRILL",
+   "address": "2955 BLOOR ST W, TORONTO, ON, M8X 1B8",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-08",
+   "licence_no": "B71-5691109"
+  },
+  {
+   "name": "RAHA CAFE",
+   "address": "1726 LAWRENCE AVE E, TORONTO, ON, M1R 2Y1",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-08",
+   "licence_no": "B71-5691759"
+  },
+  {
+   "name": "KABABISTAN",
+   "address": "1646 VICTORIA PARK AVE, #1A, TORONTO, ON, M1R 1P8",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-08",
+   "licence_no": "B71-5691802"
+  },
+  {
+   "name": "TOP MILK MART",
+   "address": "2922 EGLINTON AVE E, TORONTO, ON, M1J 2E4",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-07",
+   "licence_no": "B50-5687557"
+  },
+  {
+   "name": "DEAR DELHI",
+   "address": "1133 QUEEN'S PLATE DR, #1213, TORONTO, ON, M9W 0G4",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-07",
+   "licence_no": "B50-5691131"
+  },
+  {
+   "name": "S&R CONVENIENCE",
+   "address": "743 PAPE AVE, TORONTO, ON, M4K 3T1",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-07",
+   "licence_no": "B50-5689912"
+  },
+  {
+   "name": "THE GOVERNING COUNCIL OF THE UNIVERSITY OF TORONTO",
+   "address": "700 SPADINA AVE, TORONTO, ON, M5S 2J3",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-07",
+   "licence_no": "B50-5688366"
+  },
+  {
+   "name": "SECOND CUP",
+   "address": "81 BAY ST, LEVEL 1, TORONTO, ON, M5J 1E6",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-07",
+   "licence_no": "B50-5691842"
+  },
+  {
+   "name": "VANILLA BITE BAKERY",
+   "address": "389 FRONT ST W, TORONTO, ON, M5V 3R9",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-07",
+   "licence_no": "B71-5689909"
+  },
+  {
+   "name": "TACO BELL 6340",
+   "address": "650 DUNDAS ST E, #1, TORONTO, ON, M5A 0R3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-07",
+   "licence_no": "B71-5691768"
+  },
+  {
+   "name": "IMPERFECT FRESH EATS",
+   "address": "106 DANFORTH AVE, TORONTO, ON, M4K 1N1",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-07",
+   "licence_no": "B71-5691819"
+  },
   {
    "name": "CHETTINADU ARUSUVAI CHOLAI",
    "address": "2900 MARKHAM RD, FC3-FC4, TORONTO, ON, M1X 1E6",
@@ -4733,13 +4852,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-09-08",
    "licence_no": "B71-5664956"
-  },
-  {
-   "name": "SUBHAN HALAL PIZZA & CHICKEN",
-   "address": "2970 DANFORTH AVE, TORONTO, ON, M4C 1M6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-09-08",
-   "licence_no": "B71-4532206"
   },
   {
    "name": "WINGS UP",
