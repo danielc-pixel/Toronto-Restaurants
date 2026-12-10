@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-08T22:09:38+00:00",
+ "generated_at": "2026-12-10T01:12:04+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 861,
+ "count": 860,
  "debug": {
-  "rows_scanned": 160377,
+  "rows_scanned": 160389,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -42,23 +42,23 @@
   "top_categories": [
    [
     "EATING OR DRINKING ESTABLISHMENT",
-    36737
+    36743
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-    26399
+    26402
    ],
    [
     "PUBLIC GARAGE",
-    11764
+    11762
    ],
    [
     "PERSONAL SERVICES SETTINGS",
-    11274
+    11279
    ],
    [
     "TAXICAB OWNER",
-    9329
+    9330
    ],
    [
     "BUILDING RENOVATOR",
@@ -70,19 +70,19 @@
    ],
    [
     "TOW TRUCK OWNER",
-    4826
+    4825
    ],
    [
     "TEMPORARY SIGN - MOBILE",
-    4545
+    4547
    ],
    [
     "MASTER PLUMBER",
-    3290
+    3289
    ],
    [
     "DRIVING INSTRUCTOR (V)",
-    3137
+    3136
    ],
    [
     "SIDEWALK CAFE",
@@ -102,7 +102,7 @@
    ],
    [
     "COMMERCIAL PARKING LOT",
-    2064
+    2063
    ],
    [
     "HOLISTIC CENTRE",
@@ -110,7 +110,7 @@
    ],
    [
     "SECOND-HAND SHOP",
-    1813
+    1814
    ],
    [
     "MASTER HEATING INSTALLER",
@@ -154,7 +154,7 @@
    ],
    [
     "VAPOUR PRODUCT RETAILER",
-    565
+    566
    ],
    [
     "HAWKER/PEDLAR ON FOOT",
@@ -169,6 +169,48 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2027-01-01",
    "licence_no": "B71-5691177"
+  },
+  {
+   "name": "BLOOM MART AND FLOWERS",
+   "address": "3150 EGLINTON AVE E, #3, TORONTO, ON, M1J 2H2",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-09",
+   "licence_no": "B50-5687565"
+  },
+  {
+   "name": "JJ'S CATERING",
+   "address": "100 LESMILL RD, TORONTO, ON, M3B 3P8",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-09",
+   "licence_no": "B50-5688792"
+  },
+  {
+   "name": "ESTO ES COLOMBIA RESTAURANT",
+   "address": "2848 DUFFERIN ST, TORONTO, ON, M6B 3S3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-09",
+   "licence_no": "B71-5688531"
+  },
+  {
+   "name": "EMILIA",
+   "address": "505 RICHMOND ST W, R1K, TORONTO, ON, M5V 0P4",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-09",
+   "licence_no": "B71-5691022"
+  },
+  {
+   "name": "SALSA ST. MEXICAN GRILL",
+   "address": "1077 WILSON AVE, #8, TORONTO, ON, M3K 1G7",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-09",
+   "licence_no": "B71-5691763"
+  },
+  {
+   "name": "URBANNA COFFEE",
+   "address": "2336 DANFORTH AVE, TORONTO, ON, M4C 1K7",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-09",
+   "licence_no": "B71-5691824"
   },
   {
    "name": "ISLAND OYSTERS",
@@ -190,6 +232,20 @@
    "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
    "issued": "2026-12-08",
    "licence_no": "B50-5691083"
+  },
+  {
+   "name": "PARAISO LATINO 1",
+   "address": "40 CARL HALL RD, #4, TORONTO, ON, M3K 2C1",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-08",
+   "licence_no": "B50-5684295"
+  },
+  {
+   "name": "HARINA BAKE SHOPPE",
+   "address": "314 WILSON AVE, TORONTO, ON, M3H 1S8",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-08",
+   "licence_no": "B50-5691920"
   },
   {
    "name": "POPEYES LOUISIANA KITCHEN",
@@ -225,6 +281,34 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-12-08",
    "licence_no": "B71-5691802"
+  },
+  {
+   "name": "PURRFECT CAFE",
+   "address": "2181 MCNICOLL AVE, #7&8, TORONTO, ON, M1V 0G8",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-08",
+   "licence_no": "B71-55B0227"
+  },
+  {
+   "name": "SNAPBACK COFFEE",
+   "address": "4679 KINGSTON RD, #10, TORONTO, ON, M1E 2P8",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-08",
+   "licence_no": "B71-5307610"
+  },
+  {
+   "name": "LOS COMPAS TACOS",
+   "address": "140 SPADINA AVE, A101, TORONTO, ON, M5V 2L4",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-08",
+   "licence_no": "B71-5691914"
+  },
+  {
+   "name": "KUNDUZ PALAW RESTAURANT AND CATERING",
+   "address": "2140 KIPLING AVE, #6, TORONTO, ON, M9W 4K5",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-08",
+   "licence_no": "B71-5691916"
   },
   {
    "name": "TOP MILK MART",
@@ -1039,7 +1123,7 @@
    "licence_no": "B71-5687541"
   },
   {
-   "name": "RENSO PHO POTLE",
+   "name": "RENSO PHO",
    "address": "506 QUEEN ST W, TORONTO, ON, M5V 2B3",
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-11-20",
@@ -6098,97 +6182,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-12",
    "licence_no": "B71-5659262"
-  },
-  {
-   "name": "AMEREX CARIBBEAN MARKET",
-   "address": "707 KENNEDY RD, #102, TORONTO, ON, M1K 2C1",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-11",
-   "licence_no": "B50-5654421"
-  },
-  {
-   "name": "FREEBIRD MARKET BAC",
-   "address": "333 BAY ST, C18, TORONTO, ON, M5H 2R2",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-11",
-   "licence_no": "B50-5654834"
-  },
-  {
-   "name": "CONO GELATO",
-   "address": "932 COLLEGE ST, TORONTO, ON, M6H 1A4",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-11",
-   "licence_no": "B50-5654846"
-  },
-  {
-   "name": "VB NEIGHBORHOOD VARIETY",
-   "address": "155 MORNINGSIDE AVE, #6, TORONTO, ON, M1E 3C8",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-11",
-   "licence_no": "B50-5656254"
-  },
-  {
-   "name": "THE SUGAR POST",
-   "address": "6 CASE GOODS LANE, TORONTO, ON, M5A 3C4",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-11",
-   "licence_no": "B50-5656940"
-  },
-  {
-   "name": "JESMIN FOODS",
-   "address": "405 PARLIAMENT ST, TORONTO, ON, M5A 3A1",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-11",
-   "licence_no": "B50-5656933"
-  },
-  {
-   "name": "ABABEEL SUPERMARKET",
-   "address": "3040 DANFORTH AVE, #1, TORONTO, ON, M4C 1N2",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-11",
-   "licence_no": "B50-5656522"
-  },
-  {
-   "name": "LA FLOTA TAKERIAS",
-   "address": "1046 FINCH AVE W, TORONTO, ON, M3J 2E2",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-11",
-   "licence_no": "B71-5650955"
-  },
-  {
-   "name": "BULK BARN FOODS",
-   "address": "3003 DANFORTH AVE, #33, TORONTO, ON, M4C 1M9",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-10",
-   "licence_no": "B50-5646270"
-  },
-  {
-   "name": "NAZ'S HALAL LOCKPORT",
-   "address": "20 LOCKPORT AVE, #112 - 113, TORONTO, ON, M8Z 2R7",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-10",
-   "licence_no": "B50-5652862"
-  },
-  {
-   "name": "",
-   "address": "5425 YONGE ST, TORONTO, ON, M2N 5R6",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-10",
-   "licence_no": "B50-5658226"
-  },
-  {
-   "name": "LA MIXTECA",
-   "address": "533 BLOOR ST W, TORONTO, ON, M5S 1Y5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-10",
-   "licence_no": "B71-5657851"
-  },
-  {
-   "name": "PHOLOSOPHY",
-   "address": "704-706 SPADINA AVE, TORONTO, ON, M5S 2J2",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-10",
-   "licence_no": "B71-5658242"
   }
  ]
 }
