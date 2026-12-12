@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-11T03:59:45+00:00",
+ "generated_at": "2026-12-12T03:51:47+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 868,
+ "count": 875,
  "debug": {
-  "rows_scanned": 160406,
+  "rows_scanned": 160424,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -42,19 +42,19 @@
   "top_categories": [
    [
     "EATING OR DRINKING ESTABLISHMENT",
-    36749
+    36754
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-    26405
+    26406
    ],
    [
     "PUBLIC GARAGE",
-    11765
+    11767
    ],
    [
     "PERSONAL SERVICES SETTINGS",
-    11280
+    11283
    ],
    [
     "TAXICAB OWNER",
@@ -62,7 +62,7 @@
    ],
    [
     "BUILDING RENOVATOR",
-    9052
+    9053
    ],
    [
     "NOISE EXEMPTION",
@@ -74,7 +74,7 @@
    ],
    [
     "TEMPORARY SIGN - MOBILE",
-    4547
+    4549
    ],
    [
     "MASTER PLUMBER",
@@ -82,11 +82,11 @@
    ],
    [
     "DRIVING INSTRUCTOR (V)",
-    3136
+    3137
    ],
    [
     "SIDEWALK CAFE",
-    2500
+    2501
    ],
    [
     "PLUMBING CONTRACTOR",
@@ -94,7 +94,7 @@
    ],
    [
     "LIMOUSINE OWNER",
-    2356
+    2357
    ],
    [
     "LAUNDRY PREMISES",
@@ -106,7 +106,7 @@
    ],
    [
     "HOLISTIC CENTRE",
-    2046
+    2045
    ],
    [
     "SECOND-HAND SHOP",
@@ -126,7 +126,7 @@
    ],
    [
     "NON-MOTORIZED REFRESHMENT VEHICLE OWNER",
-    1069
+    1068
    ],
    [
     "HEATING CONTRACTOR",
@@ -134,7 +134,7 @@
    ],
    [
     "DRIVING SCHOOL OPERATOR (B)",
-    775
+    776
    ],
    [
     "MARKETING DISPLAY",
@@ -154,7 +154,7 @@
    ],
    [
     "VAPOUR PRODUCT RETAILER",
-    566
+    567
    ],
    [
     "HAWKER/PEDLAR ON FOOT",
@@ -169,6 +169,41 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2027-01-01",
    "licence_no": "B71-5691177"
+  },
+  {
+   "name": "CHE SAI GON",
+   "address": "2437 FINCH AVE W, #7, TORONTO, ON, M9M 2E7",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-11",
+   "licence_no": "B50-5690628"
+  },
+  {
+   "name": "THE ELMWOOD",
+   "address": "753 THE QUEENSWAY, TORONTO, ON, M8Z 1M8",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-11",
+   "licence_no": "B71-5688239"
+  },
+  {
+   "name": "CONG CAPHE",
+   "address": "5511 YONGE ST, TORONTO, ON, M2N 5S3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-11",
+   "licence_no": "B71-5690473"
+  },
+  {
+   "name": "WATER TO WINE",
+   "address": "1662 QUEEN ST W, TORONTO, ON, M6R 1B2",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-11",
+   "licence_no": "B71-5690479"
+  },
+  {
+   "name": "PHO CO",
+   "address": "650 YONGE ST, TORONTO, ON, M4Y 2A6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-11",
+   "licence_no": "B71-5691935"
   },
   {
    "name": "LUCKY LOTTO",
@@ -190,6 +225,20 @@
    "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
    "issued": "2026-12-10",
    "licence_no": "B50-5690603"
+  },
+  {
+   "name": "SOBR MARKET HOLDINGS",
+   "address": "30 LENNOX ST, #23-24, TORONTO, ON, M6G 0B5",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-10",
+   "licence_no": "B50-5689861"
+  },
+  {
+   "name": "COURAGE COOKIES DUNDAS WEST",
+   "address": "1561 DUNDAS ST W, MAIN FLR, TORONTO, ON, M6K 1T9",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-10",
+   "licence_no": "B50-5691910"
   },
   {
    "name": "BAO HOUSE (DUNDAS TORONTO)",
@@ -225,6 +274,20 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-12-10",
    "licence_no": "B71-5692167"
+  },
+  {
+   "name": "LA UNICA 03",
+   "address": "1820 EGLINTON AVE W, TORONTO, ON, M6E 2H6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-10",
+   "licence_no": "B71-5692226"
+  },
+  {
+   "name": "CHEF RAJESH",
+   "address": "2478 KINGSTON RD, TORONTO, ON, M1N 1V3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-10",
+   "licence_no": "B71-5692281"
   },
   {
    "name": "BLOOM MART AND FLOWERS",
@@ -6224,20 +6287,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-14",
    "licence_no": "B71-5652274"
-  },
-  {
-   "name": "GOLDEN WHEAT BAKERY CAFE",
-   "address": "575 ROGERS RD, TORONTO, ON, M6M 1B7",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-13",
-   "licence_no": "B50-5659459"
-  },
-  {
-   "name": "Z-TECA MEXICAN EATERY",
-   "address": "4700 KEELE ST, #4, TORONTO, ON, M3J 1P3",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-13",
-   "licence_no": "B71-5610825"
   }
  ]
 }
