@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T03:51:47+00:00",
+ "generated_at": "2026-12-13T02:29:26+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 875,
+ "count": 863,
  "debug": {
   "rows_scanned": 160424,
   "fields": [
@@ -6203,90 +6203,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-15",
    "licence_no": "B71-5659048"
-  },
-  {
-   "name": "C2MART",
-   "address": "3577 LAKE SHORE BLVD W, TORONTO, ON, M8W 1P5",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-14",
-   "licence_no": "B50-5650774"
-  },
-  {
-   "name": "THE WINGSPOT - REXDALE",
-   "address": "2687 KIPLING AVE, #15, TORONTO, ON, M9V 5G6",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-14",
-   "licence_no": "B50-5652284"
-  },
-  {
-   "name": "ALLAN'S PASTRY SHOP",
-   "address": "3064 DON MILLS RD, #13B, TORONTO, ON, M2J 3C1",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-14",
-   "licence_no": "B50-5659663"
-  },
-  {
-   "name": "WILLOW COLLECTIVE",
-   "address": "2256 QUEEN ST E, TORONTO, ON, M4E 1G2",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-14",
-   "licence_no": "B71-5657379"
-  },
-  {
-   "name": "ICHA TEA",
-   "address": "8 EASTERN AVE, TORONTO, ON, M5A 1H4",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-14",
-   "licence_no": "B71-5658253"
-  },
-  {
-   "name": "POPEYES LOUISIANA KITCHEN",
-   "address": "3070 DON MILLS RD, TORONTO, ON, M2J 3C1",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-14",
-   "licence_no": "B71-5659078"
-  },
-  {
-   "name": "850 DEGREES",
-   "address": "2197 BLOOR ST W, TORONTO, ON, M6S 1N2",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-14",
-   "licence_no": "B71-5659232"
-  },
-  {
-   "name": "VIET CAPHE",
-   "address": "866 EGLINTON AVE W, TORONTO, ON, M6C 2B6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-14",
-   "licence_no": "B71-5659233"
-  },
-  {
-   "name": "RED SWAN PIZZA",
-   "address": "2524 FINCH AVE W, #19, TORONTO, ON, M9M 2G3",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-14",
-   "licence_no": "B71-5659648"
-  },
-  {
-   "name": "RAHAT BAKERY",
-   "address": "69 LEBOVIC AVE, D110, TORONTO, ON, M1L 0H2",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-14",
-   "licence_no": "B71-5625176"
-  },
-  {
-   "name": "APEX SHAWARMA",
-   "address": "1549 BAYVIEW AVE, TORONTO, ON, M4G 3B5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-14",
-   "licence_no": "B71-5624006"
-  },
-  {
-   "name": "SEOUL GAMJATANG BALDWIN",
-   "address": "3 BALDWIN ST, TORONTO, ON, M5T 1L1",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-14",
-   "licence_no": "B71-5652274"
   }
  ]
 }
