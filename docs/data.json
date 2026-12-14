@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-13T02:29:26+00:00",
+ "generated_at": "2026-12-14T02:15:40+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 863,
+ "count": 865,
  "debug": {
-  "rows_scanned": 160424,
+  "rows_scanned": 160426,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -42,7 +42,7 @@
   "top_categories": [
    [
     "EATING OR DRINKING ESTABLISHMENT",
-    36754
+    36757
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
@@ -82,7 +82,7 @@
    ],
    [
     "DRIVING INSTRUCTOR (V)",
-    3137
+    3136
    ],
    [
     "SIDEWALK CAFE",
@@ -169,6 +169,34 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2027-01-01",
    "licence_no": "B71-5691177"
+  },
+  {
+   "name": "TIM HORTONS",
+   "address": "51 EAST LIBERTY ST, TORONTO, ON, M6K 3P8",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-12",
+   "licence_no": "B50-5692211"
+  },
+  {
+   "name": "COYOTEJACKS BAR AND GRILL",
+   "address": "200 BELLAMY RD N, #5, TORONTO, ON, M1J 2L6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-12",
+   "licence_no": "B71-5682804"
+  },
+  {
+   "name": "IQ FOODS",
+   "address": "1092 QUEEN ST W, TORONTO, ON, M6J 1H9",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-12",
+   "licence_no": "B71-5690013"
+  },
+  {
+   "name": "YAKINIKU LEGEND",
+   "address": "900 DON MILLS RD, #3, TORONTO, ON, M3C 1V6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-12",
+   "licence_no": "B71-5691843"
   },
   {
    "name": "CHE SAI GON",
@@ -6189,20 +6217,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-17",
    "licence_no": "B71-5658250"
-  },
-  {
-   "name": "KHAN'S NASHVILLE",
-   "address": "1189 BRIMLEY RD, TORONTO, ON, M1P 3G5",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-15",
-   "licence_no": "B50-5659669"
-  },
-  {
-   "name": "CMT8",
-   "address": "81 HURON ST, LOWER FLR, TORONTO, ON, M5T 2A8",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-15",
-   "licence_no": "B71-5659048"
   }
  ]
 }
