@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-14T02:15:40+00:00",
+ "generated_at": "2026-12-15T08:07:32+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 865,
+ "count": 875,
  "debug": {
-  "rows_scanned": 160426,
+  "rows_scanned": 160420,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -42,15 +42,15 @@
   "top_categories": [
    [
     "EATING OR DRINKING ESTABLISHMENT",
-    36757
+    36749
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-    26406
+    26413
    ],
    [
     "PUBLIC GARAGE",
-    11767
+    11768
    ],
    [
     "PERSONAL SERVICES SETTINGS",
@@ -58,11 +58,11 @@
    ],
    [
     "TAXICAB OWNER",
-    9330
+    9328
    ],
    [
     "BUILDING RENOVATOR",
-    9053
+    9046
    ],
    [
     "NOISE EXEMPTION",
@@ -86,11 +86,11 @@
    ],
    [
     "SIDEWALK CAFE",
-    2501
+    2502
    ],
    [
     "PLUMBING CONTRACTOR",
-    2387
+    2388
    ],
    [
     "LIMOUSINE OWNER",
@@ -98,7 +98,7 @@
    ],
    [
     "LAUNDRY PREMISES",
-    2246
+    2247
    ],
    [
     "COMMERCIAL PARKING LOT",
@@ -106,11 +106,11 @@
    ],
    [
     "HOLISTIC CENTRE",
-    2045
+    2046
    ],
    [
     "SECOND-HAND SHOP",
-    1813
+    1812
    ],
    [
     "MASTER HEATING INSTALLER",
@@ -118,7 +118,7 @@
    ],
    [
     "MOTORIZED REFRESHMENT VEHICLE OWNER",
-    1365
+    1364
    ],
    [
     "CLOTHING DROP BOX LOCATION PERMIT",
@@ -169,6 +169,76 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2027-01-01",
    "licence_no": "B71-5691177"
+  },
+  {
+   "name": "THE MADRAS BATTER HOUSE TAKEOUT",
+   "address": "1260 KENNEDY RD, #1, TORONTO, ON, M1P 2L3",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-15",
+   "licence_no": "B50-5688343"
+  },
+  {
+   "name": "GT DRAGON CHINESE RESTAURANT",
+   "address": "58 MARINE PARADE DR, #116, TORONTO, ON, M8V 4G1",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-15",
+   "licence_no": "B50-5690508"
+  },
+  {
+   "name": "REAL FRUIT BUBBLE TEA INC",
+   "address": "3401 DUFFERIN ST, FC02, TORONTO, ON, M6A 2T9",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-15",
+   "licence_no": "B50-5691900"
+  },
+  {
+   "name": "ERVANARIA ANGRA",
+   "address": "1225 SHAW ST, TORONTO, ON, M6G 3N9",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-14",
+   "licence_no": "B50-5693139"
+  },
+  {
+   "name": "BECKERS CONVENIENCE STORE",
+   "address": "2563 YONGE ST, TORONTO, ON, M4P 2J1",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-14",
+   "licence_no": "B50-5690485"
+  },
+  {
+   "name": "HEALTHY PLANET - LEASIDE",
+   "address": "89 LAIRD DR, #1, TORONTO, ON, M4G 3T7",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-14",
+   "licence_no": "B50-5690610"
+  },
+  {
+   "name": "MOCHI LAB",
+   "address": "10 NORTHTOWN WAY, #112, TORONTO, ON, M2N 7L4",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-14",
+   "licence_no": "B50-5693191"
+  },
+  {
+   "name": "MOCHI LAB",
+   "address": "3290 MIDLAND AVE, #6F, TORONTO, ON, M1V 3Z9",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-14",
+   "licence_no": "B50-5693195"
+  },
+  {
+   "name": "CAF\u00c9 CAROLINA",
+   "address": "188 UNIVERSITY AVE, TORONTO, ON, M5H 0A3",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-14",
+   "licence_no": "B50-5693157"
+  },
+  {
+   "name": "BUBBYS BAGELS",
+   "address": "3030 BATHURST ST, TORONTO, ON, M6B 3B6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-14",
+   "licence_no": "B71-5670968"
   },
   {
    "name": "TIM HORTONS",
