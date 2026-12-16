@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-16T04:54:06+00:00",
+ "generated_at": "2026-12-16T20:06:34+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 870,
+ "count": 878,
  "debug": {
-  "rows_scanned": 160420,
+  "rows_scanned": 160430,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -42,15 +42,15 @@
   "top_categories": [
    [
     "EATING OR DRINKING ESTABLISHMENT",
-    36749
+    36752
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-    26413
+    26411
    ],
    [
     "PUBLIC GARAGE",
-    11768
+    11769
    ],
    [
     "PERSONAL SERVICES SETTINGS",
@@ -58,7 +58,7 @@
    ],
    [
     "TAXICAB OWNER",
-    9328
+    9326
    ],
    [
     "BUILDING RENOVATOR",
@@ -74,15 +74,15 @@
    ],
    [
     "TEMPORARY SIGN - MOBILE",
-    4549
+    4557
    ],
    [
     "MASTER PLUMBER",
-    3289
+    3288
    ],
    [
     "DRIVING INSTRUCTOR (V)",
-    3136
+    3137
    ],
    [
     "SIDEWALK CAFE",
@@ -94,7 +94,7 @@
    ],
    [
     "LIMOUSINE OWNER",
-    2357
+    2360
    ],
    [
     "LAUNDRY PREMISES",
@@ -110,15 +110,15 @@
    ],
    [
     "SECOND-HAND SHOP",
-    1812
+    1811
    ],
    [
     "MASTER HEATING INSTALLER",
-    1422
+    1421
    ],
    [
     "MOTORIZED REFRESHMENT VEHICLE OWNER",
-    1364
+    1365
    ],
    [
     "CLOTHING DROP BOX LOCATION PERMIT",
@@ -171,6 +171,41 @@
    "licence_no": "B71-5691177"
   },
   {
+   "name": "BITONDO'S PIZZERIA",
+   "address": "11 CLINTON ST, TORONTO, ON, M6J 2N7",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-16",
+   "licence_no": "B71-5693172"
+  },
+  {
+   "name": "TIM HORTONS",
+   "address": "2280 MARKHAM RD, TORONTO, ON, M1B 2W4",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-16",
+   "licence_no": "B71-5691908"
+  },
+  {
+   "name": "ADANA KEBAB",
+   "address": "1960 LAWRENCE AVE E, #11, TORONTO, ON, M1R 2Z1",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-16",
+   "licence_no": "B71-5693152"
+  },
+  {
+   "name": "SUBWAY",
+   "address": "150 DUNDAS ST W, #103, TORONTO, ON, M5G 1C6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-16",
+   "licence_no": "B71-5693162"
+  },
+  {
+   "name": "POPEYES LOUISIANA KITCHEN",
+   "address": "3790 BATHURST ST, TORONTO, ON, M3H 3M9",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-16",
+   "licence_no": "B71-5693164"
+  },
+  {
    "name": "THE MADRAS BATTER HOUSE TAKEOUT",
    "address": "1260 KENNEDY RD, #1, TORONTO, ON, M1P 2L3",
    "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
@@ -190,6 +225,27 @@
    "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
    "issued": "2026-12-15",
    "licence_no": "B50-5691900"
+  },
+  {
+   "name": "SUSHI GEN",
+   "address": "3360 YONGE ST, TORONTO, ON, M4N 2M7",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-15",
+   "licence_no": "B71-5693255"
+  },
+  {
+   "name": "ALBION CAFE & BAKERY",
+   "address": "900 ALBION RD, C22, TORONTO, ON, M9V 1A5",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-15",
+   "licence_no": "B71-5693268"
+  },
+  {
+   "name": "TIMMY'S BAGEL &COFFEE",
+   "address": "2834 MARKHAM RD, #1, TORONTO, ON, M1X 1E6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-15",
+   "licence_no": "B71-5693281"
   },
   {
    "name": "ERVANARIA ANGRA",
