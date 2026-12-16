@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-15T08:07:32+00:00",
+ "generated_at": "2026-12-16T04:54:06+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 875,
+ "count": 870,
  "debug": {
   "rows_scanned": 160420,
   "fields": [
@@ -6252,41 +6252,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-18",
    "licence_no": "B71-5660590"
-  },
-  {
-   "name": "SUN SHINE VARIETY",
-   "address": "11721 SHEPPARD AVE E, TORONTO, ON, M1B 1G3",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-17",
-   "licence_no": "B50-5660008"
-  },
-  {
-   "name": "SUNRISE CARIBBEAN RESTAURANT",
-   "address": "1277 YORK MILLS RD, #1, TORONTO, ON, M3A 1Z5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-17",
-   "licence_no": "B71-5653617"
-  },
-  {
-   "name": "SOUPERLICIOUS",
-   "address": "190 QUEEN'S PLATE DR, #24, TORONTO, ON, M9W 6Y9",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-17",
-   "licence_no": "B71-5217444"
-  },
-  {
-   "name": "FRESHII",
-   "address": "53 BLOOR ST E, TORONTO, ON, M4W 1A9",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-17",
-   "licence_no": "B71-5660016"
-  },
-  {
-   "name": "SHAWARMA ROYALE",
-   "address": "2185 SHEPPARD AVE E, #6, TORONTO, ON, M2J 0E4",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-17",
-   "licence_no": "B71-5658250"
   }
  ]
 }
