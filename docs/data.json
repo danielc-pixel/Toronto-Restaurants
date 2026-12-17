@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T20:06:34+00:00",
+ "generated_at": "2026-12-17T17:00:06+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 878,
+ "count": 872,
  "debug": {
   "rows_scanned": 160430,
   "fields": [
@@ -6266,48 +6266,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-19",
    "licence_no": "B71-5659473"
-  },
-  {
-   "name": "RICE GUY",
-   "address": "15 NORTHTOWN WAY, #31, TORONTO, ON, M2N 7A2",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-18",
-   "licence_no": "B50-5659680"
-  },
-  {
-   "name": "KFC",
-   "address": "25 THE WEST MALL, F001, TORONTO, ON, M9C 1B8",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-18",
-   "licence_no": "B50-5660569"
-  },
-  {
-   "name": "PAPA JOHNS PIZZA",
-   "address": "3289 LAKE SHORE BLVD W, TORONTO, ON, M8W 1M8",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-18",
-   "licence_no": "B50-5660572"
-  },
-  {
-   "name": "LIBERTY OVG HOSPITALITY",
-   "address": "123 GARRATT BLVD, TORONTO, ON, M3K 1Y5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-18",
-   "licence_no": "B71-5659275"
-  },
-  {
-   "name": "THE HALAL GUYS",
-   "address": "8 WELLESLEY ST E, #102, TORONTO, ON, M4Y 3B2",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-18",
-   "licence_no": "B71-5660573"
-  },
-  {
-   "name": "TIM HORTONS",
-   "address": "2171 YONGE ST, TORONTO, ON, M4S 2A8",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-18",
-   "licence_no": "B71-5660590"
   }
  ]
 }
