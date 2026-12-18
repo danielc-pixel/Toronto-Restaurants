@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17T17:00:06+00:00",
+ "generated_at": "2026-12-18T16:33:22+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 872,
+ "count": 885,
  "debug": {
-  "rows_scanned": 160430,
+  "rows_scanned": 160451,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -46,23 +46,23 @@
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-    26411
+    26419
    ],
    [
     "PUBLIC GARAGE",
-    11769
+    11771
    ],
    [
     "PERSONAL SERVICES SETTINGS",
-    11283
+    11289
    ],
    [
     "TAXICAB OWNER",
-    9326
+    9325
    ],
    [
     "BUILDING RENOVATOR",
-    9046
+    9047
    ],
    [
     "NOISE EXEMPTION",
@@ -70,15 +70,15 @@
    ],
    [
     "TOW TRUCK OWNER",
-    4824
+    4822
    ],
    [
     "TEMPORARY SIGN - MOBILE",
-    4557
+    4560
    ],
    [
     "MASTER PLUMBER",
-    3288
+    3289
    ],
    [
     "DRIVING INSTRUCTOR (V)",
@@ -94,11 +94,11 @@
    ],
    [
     "LIMOUSINE OWNER",
-    2360
+    2362
    ],
    [
     "LAUNDRY PREMISES",
-    2247
+    2248
    ],
    [
     "COMMERCIAL PARKING LOT",
@@ -110,7 +110,7 @@
    ],
    [
     "SECOND-HAND SHOP",
-    1811
+    1810
    ],
    [
     "MASTER HEATING INSTALLER",
@@ -118,7 +118,7 @@
    ],
    [
     "MOTORIZED REFRESHMENT VEHICLE OWNER",
-    1365
+    1364
    ],
    [
     "CLOTHING DROP BOX LOCATION PERMIT",
@@ -154,7 +154,7 @@
    ],
    [
     "VAPOUR PRODUCT RETAILER",
-    567
+    568
    ],
    [
     "HAWKER/PEDLAR ON FOOT",
@@ -169,6 +169,132 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2027-01-01",
    "licence_no": "B71-5691177"
+  },
+  {
+   "name": "COMPASS GROUP CANADA",
+   "address": "4001 LESLIE ST, FL1, TORONTO, ON, M2K 1E1",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-18",
+   "licence_no": "B50-5692209"
+  },
+  {
+   "name": "OMI'S SWEET N TREATS",
+   "address": "1672 ST CLAIR AVE W, TORONTO, ON, M6N 1H8",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-18",
+   "licence_no": "B50-5693925"
+  },
+  {
+   "name": "CITRUS COFFEE",
+   "address": "1104 COLLEGE ST, TORONTO, ON, M6H 1B3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-18",
+   "licence_no": "B71-5688839"
+  },
+  {
+   "name": "CAPI'S PIZZA",
+   "address": "4247 DUNDAS ST W, TORONTO, ON, M8X 1Y3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-18",
+   "licence_no": "B71-5693198"
+  },
+  {
+   "name": "MANCHU WOK",
+   "address": "20 BLOOR ST E, TORONTO, ON, M4W 3G7",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-18",
+   "licence_no": "B71-5693291"
+  },
+  {
+   "name": "THE BLUE HORSE CASCINA",
+   "address": "554 PARLIAMENT ST, TORONTO, ON, M4X 1P6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-18",
+   "licence_no": "B71-5693852"
+  },
+  {
+   "name": "VISION BADMINTON & PICKLEBALL",
+   "address": "3552 VICTORIA PARK AVE, TORONTO, ON, M2H 2N5",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-17",
+   "licence_no": "B50-5691932"
+  },
+  {
+   "name": "INS MARKET 5118",
+   "address": "2 ST CLAIR AVE E, F2, TORONTO, ON, M4T 2T5",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-17",
+   "licence_no": "B50-5693267"
+  },
+  {
+   "name": "TESCO CONVENIENCE STORE",
+   "address": "2643 EGLINTON AVE E, TORONTO, ON, M1K 2S2",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-17",
+   "licence_no": "B50-5693929"
+  },
+  {
+   "name": "KRUSTY PATTY INC",
+   "address": "1676 JANE ST, TORONTO, ON, M9N 2S2",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-17",
+   "licence_no": "B50-5688675"
+  },
+  {
+   "name": "QUEEN'S MINI MART",
+   "address": "1666 QUEEN ST W, TORONTO, ON, M6R 1B2",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-17",
+   "licence_no": "B50-5693965"
+  },
+  {
+   "name": "SI ME - VIETNAMESE ROLL EXPERIENCE",
+   "address": "4188 FINCH AVE E, #2, TORONTO, ON, M1S 4T6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-17",
+   "licence_no": "B71-5692282"
+  },
+  {
+   "name": "POPEYES LOUISIANA KITCHEN",
+   "address": "267 COLLEGE ST, C, TORONTO, ON, M5T 1R6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-17",
+   "licence_no": "B71-5693171"
+  },
+  {
+   "name": "PUR AND SIMPLE RESTAURANT",
+   "address": "79 BILLY BISHOP WAY, C2, TORONTO, ON, M3K 0C2",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-17",
+   "licence_no": "B71-5693184"
+  },
+  {
+   "name": "FRESH CUP BUBBLE TEA & CAFE",
+   "address": "3030 DON MILLS RD, #20, TORONTO, ON, M2J 3C1",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-17",
+   "licence_no": "B71-5693293"
+  },
+  {
+   "name": "DEAR GRAIN",
+   "address": "511 RICHMOND ST W, TORONTO, ON, M5V 1Y3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-17",
+   "licence_no": "B71-5693948"
+  },
+  {
+   "name": "FUSTUQ",
+   "address": "1646 VICTORIA PARK AVE, #4, TORONTO, ON, M1R 1P7",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-16",
+   "licence_no": "B50-5693165"
+  },
+  {
+   "name": "EL MILAGRITO MEXICAN FOOD",
+   "address": "1105 COLLEGE ST, TORONTO, ON, M6H 1B4",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-16",
+   "licence_no": "B50-5693819"
   },
   {
    "name": "BITONDO'S PIZZERIA",
@@ -6231,41 +6357,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-20",
    "licence_no": "B71-5661265"
-  },
-  {
-   "name": "SPIRITED TARTS & COFFEE",
-   "address": "1211 BATHURST ST, #2RR W, TORONTO, ON, M5R 3H3",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-19",
-   "licence_no": "B50-5659457"
-  },
-  {
-   "name": "LITTLE HOUSE OF DELI",
-   "address": "159 LIBERTY ST, #100, TORONTO, ON, M6K 3G3",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-19",
-   "licence_no": "B71-5659044"
-  },
-  {
-   "name": "WOW! WING HOUSE",
-   "address": "368 QUEEN ST E, TORONTO, ON, M5A 1T1",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-19",
-   "licence_no": "B71-5660593"
-  },
-  {
-   "name": "COFFEEBUFFET",
-   "address": "2033 YONGE ST, TORONTO, ON, M4S 2A2",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-19",
-   "licence_no": "B71-5660743"
-  },
-  {
-   "name": "BHOJON BARI",
-   "address": "3454 DANFORTH AVE, TORONTO, ON, M1L 1E1",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-19",
-   "licence_no": "B71-5659473"
   }
  ]
 }
