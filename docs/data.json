@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T16:33:22+00:00",
+ "generated_at": "2026-12-19T15:39:12+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 885,
+ "count": 882,
  "debug": {
-  "rows_scanned": 160451,
+  "rows_scanned": 160469,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -42,19 +42,19 @@
   "top_categories": [
    [
     "EATING OR DRINKING ESTABLISHMENT",
-    36752
+    36756
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-    26419
+    26423
    ],
    [
     "PUBLIC GARAGE",
-    11771
+    11770
    ],
    [
     "PERSONAL SERVICES SETTINGS",
-    11289
+    11292
    ],
    [
     "TAXICAB OWNER",
@@ -74,11 +74,11 @@
    ],
    [
     "TEMPORARY SIGN - MOBILE",
-    4560
+    4562
    ],
    [
     "MASTER PLUMBER",
-    3289
+    3290
    ],
    [
     "DRIVING INSTRUCTOR (V)",
@@ -86,11 +86,11 @@
    ],
    [
     "SIDEWALK CAFE",
-    2502
+    2503
    ],
    [
     "PLUMBING CONTRACTOR",
-    2388
+    2390
    ],
    [
     "LIMOUSINE OWNER",
@@ -106,7 +106,7 @@
    ],
    [
     "HOLISTIC CENTRE",
-    2046
+    2047
    ],
    [
     "SECOND-HAND SHOP",
@@ -158,7 +158,7 @@
    ],
    [
     "HAWKER/PEDLAR ON FOOT",
-    528
+    529
    ]
   ]
  },
@@ -169,6 +169,34 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2027-01-01",
    "licence_no": "B71-5691177"
+  },
+  {
+   "name": "LAS MUNS",
+   "address": "143 EAST LIBERTY ST, TORONTO, ON, M6K 3K4",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-19",
+   "licence_no": "B50-5690495"
+  },
+  {
+   "name": "MA BELLE",
+   "address": "1110 WILSON AVE, TORONTO, ON, M3M 1G7",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-19",
+   "licence_no": "B50-5693143"
+  },
+  {
+   "name": "OSMOWS",
+   "address": "1106 BLOOR ST W, TORONTO, ON, M6H 1M8",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-19",
+   "licence_no": "B71-5691925"
+  },
+  {
+   "name": "THAIROOMGRAND DOWNTOWN",
+   "address": "303 KING ST W, TORONTO, ON, M5V 1J5",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-19",
+   "licence_no": "B71-5693976"
   },
   {
    "name": "COMPASS GROUP CANADA",
@@ -183,6 +211,20 @@
    "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
    "issued": "2026-12-18",
    "licence_no": "B50-5693925"
+  },
+  {
+   "name": "HIBOWL",
+   "address": "522 YONGE ST, A, TORONTO, ON, M4Y 1X9",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-18",
+   "licence_no": "B50-5694178"
+  },
+  {
+   "name": "TSAA - TEA SHOP",
+   "address": "1279 GERRARD ST E, TORONTO, ON, M4L 1Y5",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-18",
+   "licence_no": "B50-5693927"
   },
   {
    "name": "CITRUS COFFEE",
@@ -211,6 +253,27 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-12-18",
    "licence_no": "B71-5693852"
+  },
+  {
+   "name": "GROTTO BY MASAKI SAITO",
+   "address": "118 YORKVILLE AVE, P2, TORONTO, ON, M5R 1H5",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-18",
+   "licence_no": "B71-5693969"
+  },
+  {
+   "name": "PHO CO BAY",
+   "address": "1761 KEELE ST, TORONTO, ON, M6M 3W9",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-18",
+   "licence_no": "B71-5694149"
+  },
+  {
+   "name": "SMOKE'S POUTINERIE",
+   "address": "455 SPADINA AVE, #100, TORONTO, ON, M5S 2G8",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-18",
+   "licence_no": "B71-5694180"
   },
   {
    "name": "VISION BADMINTON & PICKLEBALL",
@@ -6273,90 +6336,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-21",
    "licence_no": "B71-5661679"
-  },
-  {
-   "name": "INFINITY MART",
-   "address": "1930 QUEEN ST E, TORONTO, ON, M4L 1H6",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-20",
-   "licence_no": "B50-5653197"
-  },
-  {
-   "name": "LULA GOURMET",
-   "address": "913 ALNESS ST, #5, TORONTO, ON, M3J 2J1",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-20",
-   "licence_no": "B50-5659639"
-  },
-  {
-   "name": "BANH MI BA LE",
-   "address": "605 ROGERS RD, A2, TORONTO, ON, M6M 1B9",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-20",
-   "licence_no": "B50-5660542"
-  },
-  {
-   "name": "JUGO JUICE",
-   "address": "66 WELLINGTON ST W, #58A, TORONTO, ON, M5J 2W4",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-20",
-   "licence_no": "B50-5633895"
-  },
-  {
-   "name": "6IXTY WINGS JANE",
-   "address": "4714 JANE ST, TORONTO, ON, M3N 2L2",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-20",
-   "licence_no": "B50-5654435"
-  },
-  {
-   "name": "NATURAL VYBES JUICE & TEA BAR",
-   "address": "2637 EGLINTON AVE W, TORONTO, ON, M6M 1T6",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-20",
-   "licence_no": "B50-5659240"
-  },
-  {
-   "name": "SUSHI&BBBOP",
-   "address": "384 YONGE ST, #57, TORONTO, ON, M5B 1S8",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-20",
-   "licence_no": "B50-5661253"
-  },
-  {
-   "name": "SAMOSA BOULEVARD",
-   "address": "1210 KING ST W, TORONTO, ON, M6K 1G4",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-20",
-   "licence_no": "B71-5653186"
-  },
-  {
-   "name": "THE ONZON THAI STREET FOOD & BAR",
-   "address": "2411 ST CLAIR AVE W, TORONTO, ON, M6N 1K9",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-20",
-   "licence_no": "B71-5660541"
-  },
-  {
-   "name": "BLACKBIRD ANNEX",
-   "address": "610 MARKHAM ST, TORONTO, ON, M6G 2L8",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-20",
-   "licence_no": "B71-5661204"
-  },
-  {
-   "name": "KIMSOONRYE DAK GANGJEONG",
-   "address": "620 BLOOR ST W, TORONTO, ON, M6G 1K7",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-20",
-   "licence_no": "B71-5661258"
-  },
-  {
-   "name": "BFF",
-   "address": "49 EAST LIBERTY ST, #2, TORONTO, ON, M6K 0B2",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-20",
-   "licence_no": "B71-5661265"
   }
  ]
 }
