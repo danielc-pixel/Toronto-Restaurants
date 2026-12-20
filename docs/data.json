@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T15:39:12+00:00",
+ "generated_at": "2026-12-20T15:54:26+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 882,
+ "count": 867,
  "debug": {
   "rows_scanned": 160469,
   "fields": [
@@ -6231,111 +6231,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-22",
    "licence_no": "B71-5661673"
-  },
-  {
-   "name": "KELEE VIETNAMESE BAGUETTE & COFFEE",
-   "address": "3320 MIDLAND AVE, #109, TORONTO, ON, M1V 5E6",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B50-5653625"
-  },
-  {
-   "name": "INS MARKET #5037",
-   "address": "2 BLOOR ST E, R9, TORONTO, ON, M4W 1A8",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B50-5660744"
-  },
-  {
-   "name": "HING FA KILN CHICKEN",
-   "address": "23 MILLIKEN BLVD, B2, TORONTO, ON, M1V 5H7",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B50-5660754"
-  },
-  {
-   "name": "CIRCLE K",
-   "address": "30 DEAN PARK RD, R22, TORONTO, ON, M1B 3H1",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B50-5661666"
-  },
-  {
-   "name": "GRANDMA'S NOODLES",
-   "address": "8 GLEN WATFORD DR, F9, TORONTO, ON, M1S 2C1",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B50-5661667"
-  },
-  {
-   "name": "PIZZA PIZZA",
-   "address": "1601 EGLINTON AVE W, TORONTO, ON, M6E 2H1",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B71-5660029"
-  },
-  {
-   "name": "CHRONICLE COFFEE ROASTERS",
-   "address": "762 ST CLAIR AVE W, TORONTO, ON, M6C 1B5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B71-5659454"
-  },
-  {
-   "name": "WASABI SUSHI",
-   "address": "927 THE QUEENSWAY, #10, TORONTO, ON, M8Z 5Z7",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B71-5661254"
-  },
-  {
-   "name": "TANTUNI STATION",
-   "address": "3893 KEELE ST, TORONTO, ON, M3J 1N6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B71-5661284"
-  },
-  {
-   "name": "KING'S KOREAN NOODLE",
-   "address": "1549 STEELES AVE E, TORONTO, ON, M2M 3Y7",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B71-5661665"
-  },
-  {
-   "name": "MAKER PIZZA",
-   "address": "181 CARLAW AVE, B, TORONTO, ON, M4M 2S1",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B71-5661670"
-  },
-  {
-   "name": "VERS CAFE",
-   "address": "15 ADRIAN AVE, #152, TORONTO, ON, M6N 5G4",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B71-5661246"
-  },
-  {
-   "name": "GALA BBQ PLUS",
-   "address": "3101 KENNEDY RD, D5-D10, TORONTO, ON, M1V 0G9",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B71-5658233"
-  },
-  {
-   "name": "NEW YORK CITY SLIDERS",
-   "address": "433 QUEEN ST W, TORONTO, ON, M5V 2A5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B71-5661674"
-  },
-  {
-   "name": "BELLO",
-   "address": "3305 YONGE ST, A, TORONTO, ON, M4N 2L8",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-21",
-   "licence_no": "B71-5661679"
   }
  ]
 }
