@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T15:54:26+00:00",
+ "generated_at": "2026-12-21T19:59:52+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 867,
+ "count": 864,
  "debug": {
   "rows_scanned": 160469,
   "fields": [
@@ -6210,27 +6210,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-23",
    "licence_no": "B71-5653373"
-  },
-  {
-   "name": "BENTO SUSHI",
-   "address": "270 THE KINGSWAY, TORONTO, ON, M9A 3T7",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-22",
-   "licence_no": "B50-5659477"
-  },
-  {
-   "name": "ARIETE E TORO",
-   "address": "12 KEEWATIN AVE, TORONTO, ON, M4P 1Z8",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-22",
-   "licence_no": "B50-5660535"
-  },
-  {
-   "name": "HAUTE COFFEE BAR",
-   "address": "153 DUPONT ST, TORONTO, ON, M5R 1V5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-22",
-   "licence_no": "B71-5661673"
   }
  ]
 }
