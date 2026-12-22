@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-21T19:59:52+00:00",
+ "generated_at": "2026-12-22T17:47:05+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 864,
+ "count": 872,
  "debug": {
-  "rows_scanned": 160469,
+  "rows_scanned": 160110,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -42,27 +42,27 @@
   "top_categories": [
    [
     "EATING OR DRINKING ESTABLISHMENT",
-    36756
+    36688
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-    26423
+    26365
    ],
    [
     "PUBLIC GARAGE",
-    11770
+    11736
    ],
    [
     "PERSONAL SERVICES SETTINGS",
-    11292
+    11273
    ],
    [
     "TAXICAB OWNER",
-    9325
+    9322
    ],
    [
     "BUILDING RENOVATOR",
-    9047
+    8992
    ],
    [
     "NOISE EXEMPTION",
@@ -70,7 +70,7 @@
    ],
    [
     "TOW TRUCK OWNER",
-    4822
+    4818
    ],
    [
     "TEMPORARY SIGN - MOBILE",
@@ -78,11 +78,11 @@
    ],
    [
     "MASTER PLUMBER",
-    3290
+    3282
    ],
    [
     "DRIVING INSTRUCTOR (V)",
-    3137
+    3128
    ],
    [
     "SIDEWALK CAFE",
@@ -90,7 +90,7 @@
    ],
    [
     "PLUMBING CONTRACTOR",
-    2390
+    2376
    ],
    [
     "LIMOUSINE OWNER",
@@ -98,27 +98,27 @@
    ],
    [
     "LAUNDRY PREMISES",
-    2248
+    2237
    ],
    [
     "COMMERCIAL PARKING LOT",
-    2063
+    2060
    ],
    [
     "HOLISTIC CENTRE",
-    2047
+    2040
    ],
    [
     "SECOND-HAND SHOP",
-    1810
+    1802
    ],
    [
     "MASTER HEATING INSTALLER",
-    1421
+    1410
    ],
    [
     "MOTORIZED REFRESHMENT VEHICLE OWNER",
-    1364
+    1360
    ],
    [
     "CLOTHING DROP BOX LOCATION PERMIT",
@@ -126,11 +126,11 @@
    ],
    [
     "NON-MOTORIZED REFRESHMENT VEHICLE OWNER",
-    1068
+    1067
    ],
    [
     "HEATING CONTRACTOR",
-    799
+    788
    ],
    [
     "DRIVING SCHOOL OPERATOR (B)",
@@ -169,6 +169,69 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2027-01-01",
    "licence_no": "B71-5691177"
+  },
+  {
+   "name": "WESTWAY DOLLAR AND UP",
+   "address": "415 THE WESTWAY, #8C, TORONTO, ON, M9R 1H5",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-22",
+   "licence_no": "B50-5690619"
+  },
+  {
+   "name": "MALLOKA RESTAURANT",
+   "address": "1867 LAWRENCE AVE E, TORONTO, ON, M1R 2Y3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-22",
+   "licence_no": "B71-5694164"
+  },
+  {
+   "name": "NUTBAR YORKVILLE",
+   "address": "102 BLOOR ST W, TORONTO, ON, M5S 1M8",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-21",
+   "licence_no": "B71-5687386"
+  },
+  {
+   "name": "WOK AND BOWL",
+   "address": "3022-3024 BATHURST ST, TORONTO, ON, M6B 3B6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-21",
+   "licence_no": "B71-5691132"
+  },
+  {
+   "name": "NINO D'AVERSA BAKERY",
+   "address": "1 TORO RD, TORONTO, ON, M3J 2A4",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-21",
+   "licence_no": "B71-4800447"
+  },
+  {
+   "name": "MI MEXICO CASERO",
+   "address": "2899 STEELES AVE W, #30, TORONTO, ON, M3J 3A1",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-21",
+   "licence_no": "B71-5694621"
+  },
+  {
+   "name": "LOKMA MONTEIRO EXPRESS",
+   "address": "1950 LAWRENCE AVE E, #3, TORONTO, ON, M1R 2Y9",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-21",
+   "licence_no": "B71-5694629"
+  },
+  {
+   "name": "SANGUINE COCKTAIL BAR",
+   "address": "942 QUEEN ST W, TORONTO, ON, M6J 1G8",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-21",
+   "licence_no": "B71-5694170"
+  },
+  {
+   "name": "ROBOT BOIL HOUSE",
+   "address": "1500 ROYAL YORK RD, #20-21, TORONTO, ON, M9P 3B5",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-21",
+   "licence_no": "B71-5694644"
   },
   {
    "name": "LAS MUNS",
@@ -6203,13 +6266,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-24",
    "licence_no": "B71-5662026"
-  },
-  {
-   "name": "FLORETTE RESTAURANT",
-   "address": "1168 QUEEN ST W, TORONTO, ON, M6J 1J5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-23",
-   "licence_no": "B71-5653373"
   }
  ]
 }
