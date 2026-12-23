@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-22T17:47:05+00:00",
+ "generated_at": "2026-12-23T17:40:26+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 872,
+ "count": 874,
  "debug": {
-  "rows_scanned": 160110,
+  "rows_scanned": 160111,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -42,23 +42,23 @@
   "top_categories": [
    [
     "EATING OR DRINKING ESTABLISHMENT",
-    36688
+    36692
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-    26365
+    26362
    ],
    [
     "PUBLIC GARAGE",
-    11736
+    11733
    ],
    [
     "PERSONAL SERVICES SETTINGS",
-    11273
+    11275
    ],
    [
     "TAXICAB OWNER",
-    9322
+    9319
    ],
    [
     "BUILDING RENOVATOR",
@@ -106,7 +106,7 @@
    ],
    [
     "HOLISTIC CENTRE",
-    2040
+    2041
    ],
    [
     "SECOND-HAND SHOP",
@@ -171,6 +171,55 @@
    "licence_no": "B71-5691177"
   },
   {
+   "name": "LOX + SCHMEAR",
+   "address": "1269 ST CLAIR AVE W, TORONTO, ON, M6E 1B8",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2027-01-01",
+   "licence_no": "B71-5694655"
+  },
+  {
+   "name": "POPEYES",
+   "address": "358 BATHURST ST, TORONTO, ON, M5T 2S6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-23",
+   "licence_no": "B71-5687551"
+  },
+  {
+   "name": "DESI MIRCHI",
+   "address": "3007 LAKE SHORE BLVD W, TORONTO, ON, M8V 1K2",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-23",
+   "licence_no": "B71-5691072"
+  },
+  {
+   "name": "HAKKA KING",
+   "address": "85 ELLESMERE RD, #5, TORONTO, ON, M1R 4C1",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-23",
+   "licence_no": "B71-5691921"
+  },
+  {
+   "name": "FOURTEEN SIXTEEN BISTRO",
+   "address": "1416 GERRARD ST E, TORONTO, ON, M4L 1Z6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-23",
+   "licence_no": "B71-5694174"
+  },
+  {
+   "name": "CHENGDU STREET FOOD",
+   "address": "405 DUNDAS ST W, TORONTO, ON, M5T 1G6",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-23",
+   "licence_no": "B71-5694570"
+  },
+  {
+   "name": "ANNAM RESTAURANT",
+   "address": "8130 SHEPPARD AVE E, #108-109, TORONTO, ON, M1B 3W3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-23",
+   "licence_no": "B71-5694656"
+  },
+  {
    "name": "WESTWAY DOLLAR AND UP",
    "address": "415 THE WESTWAY, #8C, TORONTO, ON, M9R 1H5",
    "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
@@ -178,11 +227,32 @@
    "licence_no": "B50-5690619"
   },
   {
+   "name": "KINGABUUS",
+   "address": "2007 LAWRENCE AVE W, #2A, TORONTO, ON, M9N 3V1",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-22",
+   "licence_no": "B50-5694148"
+  },
+  {
+   "name": "LA CAMPECHANITA MEXICAN SNACKS & ANTOJITOS",
+   "address": "938A WILSON AVE, TORONTO, ON, M3K 1E7",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-22",
+   "licence_no": "B50-5693937"
+  },
+  {
    "name": "MALLOKA RESTAURANT",
    "address": "1867 LAWRENCE AVE E, TORONTO, ON, M1R 2Y3",
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-12-22",
    "licence_no": "B71-5694164"
+  },
+  {
+   "name": "STATION HARE",
+   "address": "1489 GERRARD ST E, TORONTO, ON, M4L 2A4",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-22",
+   "licence_no": "B71-5694802"
   },
   {
    "name": "NUTBAR YORKVILLE",
@@ -6210,62 +6280,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-25",
    "licence_no": "B71-5662214"
-  },
-  {
-   "name": "KHAI KHAI",
-   "address": "41 LEBOVIC AVE, A126, TORONTO, ON, M1L 0H2",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-24",
-   "licence_no": "B50-5661978"
-  },
-  {
-   "name": "ZIMAL FRESH MEAT AND GROCERIES",
-   "address": "1226 DANFORTH AVE, TORONTO, ON, M4J 1M6",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-24",
-   "licence_no": "B50-5657226"
-  },
-  {
-   "name": "CO-PHEW!",
-   "address": "1883 MCNICOLL AVE, #14, TORONTO, ON, M1V 5M3",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-24",
-   "licence_no": "B71-5635362"
-  },
-  {
-   "name": "6IXTY WINGS",
-   "address": "515 EAST AVE, TORONTO, ON, M1C 2X1",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-24",
-   "licence_no": "B71-5662002"
-  },
-  {
-   "name": "NRG HAUS",
-   "address": "171 EAST LIBERTY ST, #113, TORONTO, ON, M6K 3P6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-24",
-   "licence_no": "B71-5662009"
-  },
-  {
-   "name": "PHIN LA",
-   "address": "5415 YONGE ST, TORONTO, ON, M2N 5R6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-24",
-   "licence_no": "B71-5662013"
-  },
-  {
-   "name": "HOMM THAI EATERY",
-   "address": "62 VAUGHAN RD, TORONTO, ON, M6G 2N4",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-24",
-   "licence_no": "B71-5662018"
-  },
-  {
-   "name": "VERONIKA'S PASTRY STUDIO",
-   "address": "2469 BLOOR ST W, TORONTO, ON, M6S 1P7",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-24",
-   "licence_no": "B71-5662026"
   }
  ]
 }
