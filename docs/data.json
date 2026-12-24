@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T17:40:26+00:00",
+ "generated_at": "2026-12-24T17:29:49+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 874,
+ "count": 877,
  "debug": {
-  "rows_scanned": 160111,
+  "rows_scanned": 160137,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -42,7 +42,7 @@
   "top_categories": [
    [
     "EATING OR DRINKING ESTABLISHMENT",
-    36692
+    36696
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
@@ -50,19 +50,19 @@
    ],
    [
     "PUBLIC GARAGE",
-    11733
+    11743
    ],
    [
     "PERSONAL SERVICES SETTINGS",
-    11275
+    11281
    ],
    [
     "TAXICAB OWNER",
-    9319
+    9318
    ],
    [
     "BUILDING RENOVATOR",
-    8992
+    8991
    ],
    [
     "NOISE EXEMPTION",
@@ -74,7 +74,7 @@
    ],
    [
     "TEMPORARY SIGN - MOBILE",
-    4562
+    4563
    ],
    [
     "MASTER PLUMBER",
@@ -90,15 +90,15 @@
    ],
    [
     "PLUMBING CONTRACTOR",
-    2376
+    2378
    ],
    [
     "LIMOUSINE OWNER",
-    2362
+    2364
    ],
    [
     "LAUNDRY PREMISES",
-    2237
+    2236
    ],
    [
     "COMMERCIAL PARKING LOT",
@@ -106,7 +106,7 @@
    ],
    [
     "HOLISTIC CENTRE",
-    2041
+    2043
    ],
    [
     "SECOND-HAND SHOP",
@@ -118,7 +118,7 @@
    ],
    [
     "MOTORIZED REFRESHMENT VEHICLE OWNER",
-    1360
+    1359
    ],
    [
     "CLOTHING DROP BOX LOCATION PERMIT",
@@ -178,6 +178,20 @@
    "licence_no": "B71-5694655"
   },
   {
+   "name": "RONA'S JAMAICAN RESTAURANT",
+   "address": "3254 DANFORTH AVE, FRONT UNIT, TORONTO, ON, M1L 1C2",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-24",
+   "licence_no": "B50-5691934"
+  },
+  {
+   "name": "SUKHUMVIT THAI BISTRO",
+   "address": "528 YONGE ST, TORONTO, ON, M4Y 1X9",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-24",
+   "licence_no": "B71-5695011"
+  },
+  {
    "name": "POPEYES",
    "address": "358 BATHURST ST, TORONTO, ON, M5T 2S6",
    "category": "EATING OR DRINKING ESTABLISHMENT",
@@ -218,6 +232,48 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-12-23",
    "licence_no": "B71-5694656"
+  },
+  {
+   "name": "THE IMPERIAL LOTUS",
+   "address": "78 WELLESLEY ST E, TORONTO, ON, M4Y 1H2",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-23",
+   "licence_no": "B71-5694817"
+  },
+  {
+   "name": "ROXANN'S CHILL SPOT RESTAURANT AND BAR",
+   "address": "1653 EGLINTON AVE W, TORONTO, ON, M6E 2H1",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-23",
+   "licence_no": "B71-5694987"
+  },
+  {
+   "name": "SHAAZ INDIAN CUISINE SCARBOROUGH",
+   "address": "2043 EGLINTON AVE E, TORONTO, ON, M1L 2M9",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-23",
+   "licence_no": "B71-5684521"
+  },
+  {
+   "name": "FLAMING NOODLES SCARBOROUGH",
+   "address": "385 SILVER STAR BLVD, TORONTO, ON, M1V 0E3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-23",
+   "licence_no": "B71-5694989"
+  },
+  {
+   "name": "ICE CREAM ON THE ROCK",
+   "address": "1745-1753 ALBION RD, #5, TORONTO, ON, M9V 1C3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-23",
+   "licence_no": "B71-5484591"
+  },
+  {
+   "name": "MARAVELLE",
+   "address": "3200 DUFFERIN ST, #21, TORONTO, ON, M6A 3B2",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-23",
+   "licence_no": "B71-5692179"
   },
   {
    "name": "WESTWAY DOLLAR AND UP",
@@ -6245,41 +6301,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-26",
    "licence_no": "B71-5661241"
-  },
-  {
-   "name": "HONG KONG GOODIES",
-   "address": "4186 FINCH AVE E, #29, TORONTO, ON, M1S 4T5",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-25",
-   "licence_no": "B50-5659479"
-  },
-  {
-   "name": "NATURAL TOUCH GROCERY STORE",
-   "address": "2522 EGLINTON AVE W, TORONTO, ON, M6M 1T1",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-25",
-   "licence_no": "B50-5661252"
-  },
-  {
-   "name": "SUSHI BY K",
-   "address": "874 EGLINTON AVE E, TORONTO, ON, M4G 2L1",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-25",
-   "licence_no": "B71-5656290"
-  },
-  {
-   "name": "LA PATRONA -TRADITIONAL MEXICAN FOOD",
-   "address": "1448 DANFORTH AVE, TORONTO, ON, M4J 1N4",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-25",
-   "licence_no": "B71-5662203"
-  },
-  {
-   "name": "RUBYS MEDITERRANEAN CUISINE",
-   "address": "2130 LAWRENCE AVE E, #104, TORONTO, ON, M1R 3A6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-25",
-   "licence_no": "B71-5662214"
   }
  ]
 }
