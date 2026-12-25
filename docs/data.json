@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-24T17:29:49+00:00",
+ "generated_at": "2026-12-25T17:26:42+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 877,
+ "count": 874,
  "debug": {
-  "rows_scanned": 160137,
+  "rows_scanned": 160142,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -42,27 +42,27 @@
   "top_categories": [
    [
     "EATING OR DRINKING ESTABLISHMENT",
-    36696
+    36691
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-    26362
+    26365
    ],
    [
     "PUBLIC GARAGE",
-    11743
+    11744
    ],
    [
     "PERSONAL SERVICES SETTINGS",
-    11281
+    11282
    ],
    [
     "TAXICAB OWNER",
-    9318
+    9319
    ],
    [
     "BUILDING RENOVATOR",
-    8991
+    8992
    ],
    [
     "NOISE EXEMPTION",
@@ -82,7 +82,7 @@
    ],
    [
     "DRIVING INSTRUCTOR (V)",
-    3128
+    3129
    ],
    [
     "SIDEWALK CAFE",
@@ -106,7 +106,7 @@
    ],
    [
     "HOLISTIC CENTRE",
-    2043
+    2044
    ],
    [
     "SECOND-HAND SHOP",
@@ -158,7 +158,7 @@
    ],
    [
     "HAWKER/PEDLAR ON FOOT",
-    529
+    530
    ]
   ]
  },
@@ -178,11 +178,46 @@
    "licence_no": "B71-5694655"
   },
   {
+   "name": "PEGGY'S CARIBBEAN CUISINE",
+   "address": "402 OLD KINGSTON RD, TORONTO, ON, M1C 1B6",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-25",
+   "licence_no": "B50-5692215"
+  },
+  {
+   "name": "KAYF-KO SPICES",
+   "address": "1921 EGLINTON AVE E, #126-127, TORONTO, ON, M1L 2L6",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-25",
+   "licence_no": "B50-5693144"
+  },
+  {
+   "name": "MATCHA HAUS",
+   "address": "85 PORTLAND ST, TORONTO, ON, M8Y 1A9",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-25",
+   "licence_no": "B50-5693211"
+  },
+  {
+   "name": "POPEYES LOUISIANA KITCHEN",
+   "address": "654 DUNDAS ST E, #2, TORONTO, ON, M5A 0R3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-25",
+   "licence_no": "B71-5691804"
+  },
+  {
    "name": "RONA'S JAMAICAN RESTAURANT",
    "address": "3254 DANFORTH AVE, FRONT UNIT, TORONTO, ON, M1L 1C2",
    "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
    "issued": "2026-12-24",
    "licence_no": "B50-5691934"
+  },
+  {
+   "name": "GREYSTONE SMOKE & GIFTS",
+   "address": "8 GREYSTONE WALK DR, #1A, TORONTO, ON, M1K 5J2",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-24",
+   "licence_no": "B50-5694803"
   },
   {
    "name": "SUKHUMVIT THAI BISTRO",
@@ -6245,62 +6280,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-27",
    "licence_no": "B71-5663330"
-  },
-  {
-   "name": "BOOSTER JUICE",
-   "address": "1681 LAKE SHORE BLVD E, TORONTO, ON, M4L 3W6",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-26",
-   "licence_no": "B50-5645033"
-  },
-  {
-   "name": "DIVINO",
-   "address": "23 MERCHANTS' WHARF, A, TORONTO, ON, M5A 1B6",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-26",
-   "licence_no": "B50-5660567"
-  },
-  {
-   "name": "ALITE DIVINE FOOD",
-   "address": "3834 BLOOR ST W, A, TORONTO, ON, M9B 1L1",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-26",
-   "licence_no": "B50-5661989"
-  },
-  {
-   "name": "L'AMOUR CAFE AND PASTRY",
-   "address": "953 MOUNT PLEASANT RD, TORONTO, ON, M4P 2L7",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-26",
-   "licence_no": "B50-5663152"
-  },
-  {
-   "name": "INFINITY MART",
-   "address": "170 FORT YORK BLVD, #1-2, TORONTO, ON, M5V 0E6",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-26",
-   "licence_no": "B50-5654662"
-  },
-  {
-   "name": "OUT OF OFFICE: MATCHA + BAKERY",
-   "address": "24 BATHURST ST, TORONTO, ON, M5V 0C6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-26",
-   "licence_no": "B71-5661681"
-  },
-  {
-   "name": "LUMOS CAFE",
-   "address": "106 HARBORD ST, TORONTO, ON, M5S 1G6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-26",
-   "licence_no": "B71-5663146"
-  },
-  {
-   "name": "CASA DONATO",
-   "address": "660 SPADINA AVE, TORONTO, ON, M5S 2H7",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-26",
-   "licence_no": "B71-5661241"
   }
  ]
 }
