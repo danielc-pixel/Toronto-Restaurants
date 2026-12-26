@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T17:26:42+00:00",
+ "generated_at": "2026-12-26T16:43:45+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 874,
+ "count": 864,
  "debug": {
   "rows_scanned": 160142,
   "fields": [
@@ -6210,76 +6210,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-28",
    "licence_no": "B71-5663490"
-  },
-  {
-   "name": "LITTLE CEASARS",
-   "address": "3408 DUNDAS ST W, TORONTO, ON, M6S 2S1",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-27",
-   "licence_no": "B50-5657871"
-  },
-  {
-   "name": "URBAN STOP",
-   "address": "1175 EGLINTON AVE E, #019A, TORONTO, ON, M3C 1V1",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-27",
-   "licence_no": "B50-5658225"
-  },
-  {
-   "name": "ROSSO PASTA BAR",
-   "address": "486 FRONT ST W, WM 37, TORONTO, ON, M5V 0V2",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-27",
-   "licence_no": "B50-5661268"
-  },
-  {
-   "name": "TUTTI FRUTTI FAMOUS FOODS",
-   "address": "221 AUGUSTA AVE, TORONTO, ON, M5T 2L4",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-27",
-   "licence_no": "B50-5662195"
-  },
-  {
-   "name": "CAPTAIN'S CAFE",
-   "address": "45 FOUR WINDS DR, U, TORONTO, ON, M3J 1K7",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-27",
-   "licence_no": "B50-5662201"
-  },
-  {
-   "name": "LASGIDI KITCHEN - A TASTE OF LAGOS",
-   "address": "20 LOCKPORT AVE, K3, TORONTO, ON, M8Z 2R7",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-27",
-   "licence_no": "B50-5647376"
-  },
-  {
-   "name": "PETIT DELIGHTS",
-   "address": "2130 MORNINGSIDE AVE, A1-A3, TORONTO, ON, M1X 2E5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-27",
-   "licence_no": "B71-5319707"
-  },
-  {
-   "name": "FAT BASTARD BURRITO",
-   "address": "20 BLUE JAYS WAY, #6-7, TORONTO, ON, M5V 3W6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-27",
-   "licence_no": "B71-5663175"
-  },
-  {
-   "name": "WOORIJIP",
-   "address": "4918 YONGE ST, TORONTO, ON, M2N 5N5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-27",
-   "licence_no": "B71-5663316"
-  },
-  {
-   "name": "PHO HOANG GIA -SCARBOROUGH",
-   "address": "1448 LAWRENCE AVE E, #10, TORONTO, ON, M4A 2V6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-27",
-   "licence_no": "B71-5663330"
   }
  ]
 }
