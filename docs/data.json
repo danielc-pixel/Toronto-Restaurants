@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-26T16:43:45+00:00",
+ "generated_at": "2026-12-27T17:11:12+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 864,
+ "count": 860,
  "debug": {
   "rows_scanned": 160142,
   "fields": [
@@ -6182,34 +6182,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-29",
    "licence_no": "B71-5663327"
-  },
-  {
-   "name": "EDO JAPAN #562",
-   "address": "25 THE WEST MALL, F014, TORONTO, ON, M9C 1B8",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-28",
-   "licence_no": "B50-5656288"
-  },
-  {
-   "name": "TARMAD",
-   "address": "235 DIXON RD, #16, TORONTO, ON, M9P 2M5",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-28",
-   "licence_no": "B50-5663496"
-  },
-  {
-   "name": "KAFE",
-   "address": "1024 QUEEN ST W, TORONTO, ON, M6J 1H6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-28",
-   "licence_no": "B71-5652152"
-  },
-  {
-   "name": "PUNJABI CHAAP CORNER",
-   "address": "38 ELM ST, TORONTO, ON, M5G 2K5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-28",
-   "licence_no": "B71-5663490"
   }
  ]
 }
