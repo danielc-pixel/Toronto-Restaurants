@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T17:11:12+00:00",
+ "generated_at": "2026-12-28T21:15:51+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 860,
+ "count": 853,
  "debug": {
   "rows_scanned": 160142,
   "fields": [
@@ -6133,55 +6133,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-08-30",
    "licence_no": "B71-5658254"
-  },
-  {
-   "name": "RELISH SANDWICH CO",
-   "address": "100 YONGE ST, Y9A, TORONTO, ON, M5C 2W1",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-29",
-   "licence_no": "B50-5650964"
-  },
-  {
-   "name": "SECOND CUP",
-   "address": "30 BOND ST, TORONTO, ON, M5B 1W8",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-29",
-   "licence_no": "B50-5657397"
-  },
-  {
-   "name": "BENTO SUSHI",
-   "address": "3671 DUNDAS ST W, TORONTO, ON, M6S 2T3",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-29",
-   "licence_no": "B50-5659634"
-  },
-  {
-   "name": "BENTO SUSHI",
-   "address": "11 REDWAY RD, TORONTO, ON, M4H 1P6",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-29",
-   "licence_no": "B50-5659638"
-  },
-  {
-   "name": "ANUSKAA MEAT & GROCERIES",
-   "address": "3005 ISLINGTON AVE, A, TORONTO, ON, M9L 2K9",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-29",
-   "licence_no": "B50-5660552"
-  },
-  {
-   "name": "THE PRACTICE",
-   "address": "360 DAVENPORT RD, TORONTO, ON, M5R 1K6",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-29",
-   "licence_no": "B50-5661992"
-  },
-  {
-   "name": "PLAYA BOWLS QUEENSWAY",
-   "address": "197 NORTH QUEEN ST, TORONTO, ON, M9C 1A7",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-29",
-   "licence_no": "B71-5663327"
   }
  ]
 }
