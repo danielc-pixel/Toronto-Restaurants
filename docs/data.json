@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-28T21:15:51+00:00",
+ "generated_at": "2026-12-29T18:25:49+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 853,
+ "count": 851,
  "debug": {
   "rows_scanned": 160142,
   "fields": [
@@ -6119,20 +6119,6 @@
    "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
    "issued": "2026-08-31",
    "licence_no": "B50-5663153"
-  },
-  {
-   "name": "SALUS FRESH FOODS",
-   "address": "777 BAY ST, C203, TORONTO, ON, M5G 2C8",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-30",
-   "licence_no": "B50-5654403"
-  },
-  {
-   "name": "STACKED PANCAKE AND BREAKFAST HOUSE",
-   "address": "349 QUEEN ST W, TORONTO, ON, M5V 2A4",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-08-30",
-   "licence_no": "B71-5658254"
   }
  ]
 }
