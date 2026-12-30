@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T18:25:49+00:00",
+ "generated_at": "2026-12-30T23:12:40+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 851,
+ "count": 855,
  "debug": {
-  "rows_scanned": 160142,
+  "rows_scanned": 160104,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -42,27 +42,27 @@
   "top_categories": [
    [
     "EATING OR DRINKING ESTABLISHMENT",
-    36691
+    36682
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-    26365
+    26359
    ],
    [
     "PUBLIC GARAGE",
-    11744
+    11740
    ],
    [
     "PERSONAL SERVICES SETTINGS",
-    11282
+    11283
    ],
    [
     "TAXICAB OWNER",
-    9319
+    9318
    ],
    [
     "BUILDING RENOVATOR",
-    8992
+    8985
    ],
    [
     "NOISE EXEMPTION",
@@ -98,7 +98,7 @@
    ],
    [
     "LAUNDRY PREMISES",
-    2236
+    2237
    ],
    [
     "COMMERCIAL PARKING LOT",
@@ -110,11 +110,11 @@
    ],
    [
     "SECOND-HAND SHOP",
-    1802
+    1801
    ],
    [
     "MASTER HEATING INSTALLER",
-    1410
+    1408
    ],
    [
     "MOTORIZED REFRESHMENT VEHICLE OWNER",
@@ -126,11 +126,11 @@
    ],
    [
     "NON-MOTORIZED REFRESHMENT VEHICLE OWNER",
-    1067
+    1065
    ],
    [
     "HEATING CONTRACTOR",
-    788
+    787
    ],
    [
     "DRIVING SCHOOL OPERATOR (B)",
@@ -158,7 +158,7 @@
    ],
    [
     "HAWKER/PEDLAR ON FOOT",
-    530
+    529
    ]
   ]
  },
@@ -176,6 +176,48 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2027-01-01",
    "licence_no": "B71-5694655"
+  },
+  {
+   "name": "SHOPPERS DRUG MART #1242",
+   "address": "2863 ELLESMERE RD, TORONTO, ON, M1E 5E9",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-29",
+   "licence_no": "B50-5699133"
+  },
+  {
+   "name": "JUICY BIRDS",
+   "address": "118 JOHN ST, TORONTO, ON, M5V 2E3",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-29",
+   "licence_no": "B71-5688344"
+  },
+  {
+   "name": "PW PERSIAN MEDITERRANEAN GRILL",
+   "address": "379 EGLINTON AVE E, TORONTO, ON, M4P 1M5",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-29",
+   "licence_no": "B71-5699501"
+  },
+  {
+   "name": "BANH MI JOURNEY 8",
+   "address": "56 WELLESLEY ST W, #101, TORONTO, ON, M5S 2S3",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-28",
+   "licence_no": "B50-5693205"
+  },
+  {
+   "name": "AHMA'S TAIWANESE BISTRO",
+   "address": "384 YONGE ST, #53, TORONTO, ON, M5B 1S8",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-26",
+   "licence_no": "B50-5691817"
+  },
+  {
+   "name": "AKA-ONI JAPANESE CUISINE (SCARBOROUGH)",
+   "address": "633 SILVER STAR BLVD, #108 & 109, TORONTO, ON, M1V 5N1",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-26",
+   "licence_no": "B71-5694990"
   },
   {
    "name": "PEGGY'S CARIBBEAN CUISINE",
@@ -6105,20 +6147,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-09-01",
    "licence_no": "B71-5663864"
-  },
-  {
-   "name": "D' DOUBLES KING",
-   "address": "34 NELSON ST, TORONTO, ON, M1J 2V3",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-31",
-   "licence_no": "B50-5660579"
-  },
-  {
-   "name": "SHOPPERS DRUG MART",
-   "address": "761 KING ST W, TORONTO, ON, M5V 1N4",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-08-31",
-   "licence_no": "B50-5663153"
   }
  ]
 }
