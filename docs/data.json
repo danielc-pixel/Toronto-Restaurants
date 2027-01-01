@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-31T18:19:38+00:00",
+ "generated_at": "2027-01-01T18:39:29+00:00",
  "source": "municipal-licensing-and-standards-business-licences-and-permits (resource: Business licences data)",
  "lookback_days": 120,
- "count": 846,
+ "count": 834,
  "debug": {
-  "rows_scanned": 160109,
+  "rows_scanned": 160127,
   "fields": [
    "businessphone",
    "businessphoneext",
@@ -46,7 +46,7 @@
    ],
    [
     "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-    26359
+    26362
    ],
    [
     "PUBLIC GARAGE",
@@ -54,11 +54,11 @@
    ],
    [
     "PERSONAL SERVICES SETTINGS",
-    11285
+    11289
    ],
    [
     "TAXICAB OWNER",
-    9316
+    9318
    ],
    [
     "BUILDING RENOVATOR",
@@ -70,11 +70,11 @@
    ],
    [
     "TOW TRUCK OWNER",
-    4818
+    4817
    ],
    [
     "TEMPORARY SIGN - MOBILE",
-    4563
+    4570
    ],
    [
     "MASTER PLUMBER",
@@ -82,7 +82,7 @@
    ],
    [
     "DRIVING INSTRUCTOR (V)",
-    3130
+    3129
    ],
    [
     "SIDEWALK CAFE",
@@ -98,7 +98,7 @@
    ],
    [
     "LAUNDRY PREMISES",
-    2237
+    2238
    ],
    [
     "COMMERCIAL PARKING LOT",
@@ -110,7 +110,7 @@
    ],
    [
     "SECOND-HAND SHOP",
-    1800
+    1802
    ],
    [
     "MASTER HEATING INSTALLER",
@@ -134,7 +134,7 @@
    ],
    [
     "DRIVING SCHOOL OPERATOR (B)",
-    776
+    775
    ],
    [
     "MARKETING DISPLAY",
@@ -154,7 +154,7 @@
    ],
    [
     "VAPOUR PRODUCT RETAILER",
-    569
+    570
    ],
    [
     "HAWKER/PEDLAR ON FOOT",
@@ -163,6 +163,34 @@
   ]
  },
  "records": [
+  {
+   "name": "WORLD OF SOUVENIRS",
+   "address": "454 DUNDAS ST W, TORONTO, ON, M5T 1G9",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2027-01-01",
+   "licence_no": "B50-5694163"
+  },
+  {
+   "name": "RUMA'S KITCHEN",
+   "address": "3108 DANFORTH AVE, TORONTO, ON, M1L 1B1",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2027-01-01",
+   "licence_no": "B50-5694634"
+  },
+  {
+   "name": "OLE FASHION JERK",
+   "address": "1190 KENNEDY RD, TORONTO, ON, M1P 2L1",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2027-01-01",
+   "licence_no": "B50-5694788"
+  },
+  {
+   "name": "HABESHA VARIETY STORE",
+   "address": "905 JANE ST, TORONTO, ON, M6N 4C6",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2027-01-01",
+   "licence_no": "B50-5699841"
+  },
   {
    "name": "GYOU & SWEETS STORY",
    "address": "630 YONGE ST, TORONTO, ON, M4Y 1Z8",
@@ -185,6 +213,13 @@
    "licence_no": "B71-5699845"
   },
   {
+   "name": "XITA CHARCOAL CLUB",
+   "address": "633 SILVER STAR BLVD, #120, TORONTO, ON, M1V 5N1",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2027-01-01",
+   "licence_no": "B71-5694790"
+  },
+  {
    "name": "AARAV NUTS & SPICES INC",
    "address": "8 WESTMORE DR, W19-W21, TORONTO, ON, M9V 3Z7",
    "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
@@ -192,11 +227,32 @@
    "licence_no": "B50-5691923"
   },
   {
+   "name": "PUPUSERIA COSTA DEL SOL",
+   "address": "40 CARL HALL RD, E-13, TORONTO, ON, M3K 2C1",
+   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
+   "issued": "2026-12-31",
+   "licence_no": "B50-56A0569"
+  },
+  {
    "name": "LIU LOQUM ATELIER",
    "address": "533 COLLEGE ST, TORONTO, ON, M6G 1A8",
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-12-31",
    "licence_no": "B71-5693943"
+  },
+  {
+   "name": "BONITA YORKVILLE",
+   "address": "137 AVENUE RD, TORONTO, ON, M5R 2H7",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-31",
+   "licence_no": "B71-5699858"
+  },
+  {
+   "name": "PUR AND SIMPLE FRONT AND CHERRY",
+   "address": "373 FRONT ST E, TORONTO, ON, M5A 1H1",
+   "category": "EATING OR DRINKING ESTABLISHMENT",
+   "issued": "2026-12-31",
+   "licence_no": "B71-5696078"
   },
   {
    "name": "TAHINI'S",
@@ -4231,13 +4287,6 @@
    "licence_no": "B71-5675222"
   },
   {
-   "name": "TIAN WEI JU HEALTHY FOOD",
-   "address": "2551 PHARMACY AVE, TORONTO, ON, M1W 2K2",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-10-07",
-   "licence_no": "B71-4700302"
-  },
-  {
    "name": "CLOUD FIVE CAFE",
    "address": "888 BLOOR ST W, TORONTO, ON, M6G 1M5",
    "category": "EATING OR DRINKING ESTABLISHMENT",
@@ -5951,139 +6000,6 @@
    "category": "EATING OR DRINKING ESTABLISHMENT",
    "issued": "2026-09-03",
    "licence_no": "B71-5664660"
-  },
-  {
-   "name": "UNCLE TETSU'S JAPANESE CHEESECAKE",
-   "address": "3 DUNDAS ST W, TORONTO, ON, M5G 1Z3",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B50-5659083"
-  },
-  {
-   "name": "CATERED BREAKS RESTAURANT AND CAFE",
-   "address": "3 CONCORDE GATE, #110, TORONTO, ON, M3C 3N7",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B50-5660765"
-  },
-  {
-   "name": "LUCKY MEATS INC",
-   "address": "2490 GERRARD ST E, TORONTO, ON, M1N 1W8",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B50-5661997"
-  },
-  {
-   "name": "DOLCE CAMINO",
-   "address": "1265 MILITARY TRAIL, TORONTO, ON, M1C 1A4",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B50-5663325"
-  },
-  {
-   "name": "SENCHA",
-   "address": "527 YONGE ST, TORONTO, ON, M4Y 1Y5",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B50-5663331"
-  },
-  {
-   "name": "ABEL SMASH AND DASH",
-   "address": "85 ELLESMERE RD, F9, TORONTO, ON, M1R 4B7",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B50-5664028"
-  },
-  {
-   "name": "SAVORS",
-   "address": "335 YONGE ST, TORONTO, ON, M5B 1R7",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B50-5652925"
-  },
-  {
-   "name": "MANUEL MARKET.",
-   "address": "969 ALBION RD, TORONTO, ON, M9V 1A6",
-   "category": "TAKE-OUT OR RETAIL FOOD ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B50-5634673"
-  },
-  {
-   "name": "KAJIKEN QUEEN W",
-   "address": "214 QUEEN ST W, TORONTO, ON, M5V 1Z2",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B71-5662187"
-  },
-  {
-   "name": "FULLALUV EXPRESS",
-   "address": "1709 JANE ST, TORONTO, ON, M9N 2S3",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B71-5656931"
-  },
-  {
-   "name": "JERSEY MIKE'S",
-   "address": "40 EGLINTON AVE E, #102, TORONTO, ON, M4P 3A2",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B71-5661671"
-  },
-  {
-   "name": "A PAGNOTTA",
-   "address": "2167-2175 VICTORIA PARK AVE, TORONTO, ON, M1R 1V5",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B71-5664020"
-  },
-  {
-   "name": "HONGLAJIAO",
-   "address": "633 SILVER STAR BLVD, #119, TORONTO, ON, M1V 5N1",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B71-5664034"
-  },
-  {
-   "name": "TAIMEI BRAISED & SKEWERS",
-   "address": "5287 YONGE ST, TORONTO, ON, M2N 5R3",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B71-5664039"
-  },
-  {
-   "name": "KUNG FU TEA",
-   "address": "264 SPADINA AVE, TORONTO, ON, M5T 2E4",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B71-5664038"
-  },
-  {
-   "name": "THE BOTTOM LINE RESTAURANT",
-   "address": "22 FRONT ST W, TORONTO, ON, M5J 1C4",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B71-5664045"
-  },
-  {
-   "name": "DOLYANG LOVE&FIRE MOMO",
-   "address": "249 AUGUSTA AVE, TORONTO, ON, M5T 2L8",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B71-5664053"
-  },
-  {
-   "name": "PIZZA HUT",
-   "address": "233 EGLINTON AVE W, TORONTO, ON, M4R 1A9",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B71-5660584"
-  },
-  {
-   "name": "LAZEEZ SHAWARMA",
-   "address": "2060 ELLESMERE RD, #11, TORONTO, ON, M1H 2V6",
-   "category": "EATING OR DRINKING ESTABLISHMENT",
-   "issued": "2026-09-02",
-   "licence_no": "B71-5647537"
   }
  ]
 }
